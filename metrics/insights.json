@@ -12651,17 +12651,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "SPORT",
-  "reach": 20,
+  "reach": 21,
   "likes": 4,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 4,
-  "views": 59,
+  "views": 60,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 4,
-  "eng_rate": 0.2
+  "eng_rate": 0.1905
  },
  {
   "id": "18107621069040003",
@@ -12762,17 +12762,17 @@
   "format": "single",
   "category": "COSTA RICA",
   "pillar": "COUNTRY",
-  "reach": 3,
-  "likes": 1,
+  "reach": 10,
+  "likes": 3,
   "comments": 0,
   "saved": 0,
   "shares": 0,
-  "total_interactions": 1,
-  "views": 11,
+  "total_interactions": 3,
+  "views": 25,
   "profile_visits": 0,
   "follows": 0,
-  "interactions": 1,
-  "eng_rate": 0.3333
+  "interactions": 3,
+  "eng_rate": 0.3
  },
  {
   "id": "18122856764084318",
@@ -12781,8 +12781,15 @@
   "format": "story",
   "category": "COSTA RICA",
   "pillar": "COUNTRY",
-  "error": "(#10) Not enough viewers for the media to show insights",
-  "interactions": 0,
-  "eng_rate": null
+  "reach": 18,
+  "replies": 1,
+  "shares": 0,
+  "total_interactions": 1,
+  "views": 23,
+  "profile_visits": 0,
+  "follows": 0,
+  "navigation": 23,
+  "interactions": 1,
+  "eng_rate": 0.0556
  }
 ]

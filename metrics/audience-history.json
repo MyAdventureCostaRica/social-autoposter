@@ -8444,7 +8444,7 @@
  {
   "date": "2026-11-28",
   "metric": "followers",
-  "total": 660,
+  "total": 659,
   "countries": [
    {
     "code": "CR",
@@ -8453,8 +8453,8 @@
    },
    {
     "code": "US",
-    "pct": 12.0,
-    "value": 79
+    "pct": 11.8,
+    "value": 78
    },
    {
     "code": "GB",
@@ -8478,8 +8478,8 @@
    },
    {
     "code": "IT",
-    "pct": 1.8,
-    "value": 12
+    "pct": 1.7,
+    "value": 11
    },
    {
     "code": "MX",
