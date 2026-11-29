@@ -9191,5 +9191,25 @@
   "category": "COSTA RICA",
   "pillar": "COUNTRY",
   "caption": "On 25 July 1824, an open council in Nicoya voted to join Costa Rica. Only 40 people attended the meeting to decide the f"
+ },
+ {
+  "id": "17875832880646004",
+  "date": "2026-11-29",
+  "ts": "2026-11-29T15:19:52",
+  "base": "lib-cr-cloud-forest",
+  "format": "single",
+  "category": "COSTA RICA",
+  "pillar": "PEOPLE",
+  "caption": "In 1948, 4 young Quakers from Fairhope, Alabama, were jailed for refusing to register for the U.S. draft.\n\nIn 1951, 44 s"
+ },
+ {
+  "id": "18132127108862502",
+  "date": "2026-11-29",
+  "ts": "2026-11-29T15:19:52",
+  "base": "lib-cr-cloud-forest-story",
+  "format": "story",
+  "category": "COSTA RICA",
+  "pillar": "PEOPLE",
+  "caption": "In 1948, 4 young Quakers from Fairhope, Alabama, were jailed for refusing to register for the U.S. draft.\n\nIn 1951, 44 s"
  }
 ]
