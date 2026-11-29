@@ -12558,17 +12558,17 @@
   "format": "single",
   "category": "MULTI-SPORT",
   "pillar": "EXPEDITION",
-  "reach": 23,
+  "reach": 24,
   "likes": 2,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 2,
-  "views": 58,
+  "views": 59,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 2,
-  "eng_rate": 0.087
+  "eng_rate": 0.0833
  },
  {
   "id": "18173024011481440",
@@ -12577,17 +12577,17 @@
   "format": "single",
   "category": "COSTA RICA",
   "pillar": "FIELD",
-  "reach": 18,
+  "reach": 19,
   "likes": 1,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 1,
-  "views": 45,
+  "views": 46,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 1,
-  "eng_rate": 0.0556
+  "eng_rate": 0.0526
  },
  {
   "id": "17908079184356865",
@@ -12614,17 +12614,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "COUNTRY",
-  "reach": 24,
+  "reach": 25,
   "likes": 3,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 3,
-  "views": 60,
+  "views": 63,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 3,
-  "eng_rate": 0.125
+  "eng_rate": 0.12
  },
  {
   "id": "18121931386960587",
@@ -12651,17 +12651,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "SPORT",
-  "reach": 21,
+  "reach": 22,
   "likes": 4,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 4,
-  "views": 60,
+  "views": 63,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 4,
-  "eng_rate": 0.1905
+  "eng_rate": 0.1818
  },
  {
   "id": "18107621069040003",
@@ -12688,17 +12688,17 @@
   "format": "single",
   "category": "COSTA RICA",
   "pillar": "FIELD",
-  "reach": 17,
+  "reach": 19,
   "likes": 5,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 5,
-  "views": 32,
+  "views": 36,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 5,
-  "eng_rate": 0.2941
+  "eng_rate": 0.2632
  },
  {
   "id": "18114958868352961",
@@ -12725,17 +12725,17 @@
   "format": "single",
   "category": "CYCLING",
   "pillar": "SPORT",
-  "reach": 32,
+  "reach": 34,
   "likes": 5,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 5,
-  "views": 54,
+  "views": 57,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 5,
-  "eng_rate": 0.1562
+  "eng_rate": 0.1471
  },
  {
   "id": "18115925888062220",
@@ -12762,17 +12762,17 @@
   "format": "single",
   "category": "COSTA RICA",
   "pillar": "COUNTRY",
-  "reach": 10,
+  "reach": 15,
   "likes": 3,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 3,
-  "views": 25,
+  "views": 41,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 3,
-  "eng_rate": 0.3
+  "eng_rate": 0.2
  },
  {
   "id": "18122856764084318",
@@ -12791,5 +12791,35 @@
   "navigation": 23,
   "interactions": 1,
   "eng_rate": 0.0556
+ },
+ {
+  "id": "17875832880646004",
+  "date": "2026-11-29",
+  "base": "lib-cr-cloud-forest",
+  "format": "single",
+  "category": "COSTA RICA",
+  "pillar": "PEOPLE",
+  "reach": 9,
+  "likes": 2,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 2,
+  "views": 12,
+  "profile_visits": 0,
+  "follows": 0,
+  "interactions": 2,
+  "eng_rate": 0.2222
+ },
+ {
+  "id": "18132127108862502",
+  "date": "2026-11-29",
+  "base": "lib-cr-cloud-forest-story",
+  "format": "story",
+  "category": "COSTA RICA",
+  "pillar": "PEOPLE",
+  "error": "(#10) Not enough viewers for the media to show insights",
+  "interactions": 0,
+  "eng_rate": null
  }
 ]
