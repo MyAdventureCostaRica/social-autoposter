@@ -12614,17 +12614,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "COUNTRY",
-  "reach": 26,
+  "reach": 27,
   "likes": 3,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 3,
-  "views": 69,
+  "views": 71,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 3,
-  "eng_rate": 0.1154
+  "eng_rate": 0.1111
  },
  {
   "id": "18121931386960587",
@@ -12688,17 +12688,17 @@
   "format": "single",
   "category": "COSTA RICA",
   "pillar": "FIELD",
-  "reach": 22,
+  "reach": 25,
   "likes": 4,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 4,
-  "views": 39,
+  "views": 44,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 4,
-  "eng_rate": 0.1818
+  "eng_rate": 0.16
  },
  {
   "id": "18114958868352961",
@@ -12799,17 +12799,17 @@
   "format": "single",
   "category": "COSTA RICA",
   "pillar": "PEOPLE",
-  "reach": 27,
+  "reach": 28,
   "likes": 5,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 5,
-  "views": 40,
+  "views": 41,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 5,
-  "eng_rate": 0.1852
+  "eng_rate": 0.1786
  },
  {
   "id": "18132127108862502",
@@ -12836,17 +12836,17 @@
   "format": "single",
   "category": "COSTA RICA",
   "pillar": "COUNTRY",
-  "reach": 9,
+  "reach": 13,
   "likes": 3,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 3,
-  "views": 13,
+  "views": 19,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 3,
-  "eng_rate": 0.3333
+  "eng_rate": 0.2308
  },
  {
   "id": "17958920427276471",
@@ -12865,5 +12865,35 @@
   "navigation": 13,
   "interactions": 0,
   "eng_rate": 0.0
+ },
+ {
+  "id": "18027782903939735",
+  "date": "2026-12-01",
+  "base": "lib-gr-conchal-sunset-1",
+  "format": "carousel",
+  "category": "CYCLING",
+  "pillar": "EXPEDITION",
+  "reach": 2,
+  "likes": 0,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 0,
+  "views": 7,
+  "profile_visits": 0,
+  "follows": 0,
+  "interactions": 0,
+  "eng_rate": 0.0
+ },
+ {
+  "id": "17949387621369268",
+  "date": "2026-12-01",
+  "base": "lib-gr-conchal-sunset-1-story",
+  "format": "story",
+  "category": "CYCLING",
+  "pillar": "EXPEDITION",
+  "error": "(#10) Not enough viewers for the media to show insights",
+  "interactions": 0,
+  "eng_rate": null
  }
 ]
