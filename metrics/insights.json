@@ -12651,17 +12651,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "SPORT",
-  "reach": 23,
+  "reach": 24,
   "likes": 4,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 4,
-  "views": 67,
+  "views": 68,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 4,
-  "eng_rate": 0.1739
+  "eng_rate": 0.1667
  },
  {
   "id": "18107621069040003",
@@ -12688,17 +12688,17 @@
   "format": "single",
   "category": "COSTA RICA",
   "pillar": "FIELD",
-  "reach": 25,
+  "reach": 26,
   "likes": 4,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 4,
-  "views": 44,
+  "views": 45,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 4,
-  "eng_rate": 0.16
+  "eng_rate": 0.1538
  },
  {
   "id": "18114958868352961",
@@ -12799,17 +12799,17 @@
   "format": "single",
   "category": "COSTA RICA",
   "pillar": "PEOPLE",
-  "reach": 28,
+  "reach": 30,
   "likes": 5,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 5,
-  "views": 41,
+  "views": 43,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 5,
-  "eng_rate": 0.1786
+  "eng_rate": 0.1667
  },
  {
   "id": "18132127108862502",
@@ -12836,17 +12836,17 @@
   "format": "single",
   "category": "COSTA RICA",
   "pillar": "COUNTRY",
-  "reach": 13,
+  "reach": 14,
   "likes": 3,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 3,
-  "views": 19,
+  "views": 23,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 3,
-  "eng_rate": 0.2308
+  "eng_rate": 0.2143
  },
  {
   "id": "17958920427276471",
@@ -12873,17 +12873,17 @@
   "format": "carousel",
   "category": "CYCLING",
   "pillar": "EXPEDITION",
-  "reach": 2,
-  "likes": 0,
+  "reach": 10,
+  "likes": 3,
   "comments": 0,
   "saved": 0,
   "shares": 0,
-  "total_interactions": 0,
-  "views": 7,
+  "total_interactions": 3,
+  "views": 33,
   "profile_visits": 0,
   "follows": 0,
-  "interactions": 0,
-  "eng_rate": 0.0
+  "interactions": 3,
+  "eng_rate": 0.3
  },
  {
   "id": "17949387621369268",
@@ -12892,8 +12892,15 @@
   "format": "story",
   "category": "CYCLING",
   "pillar": "EXPEDITION",
-  "error": "(#10) Not enough viewers for the media to show insights",
+  "reach": 9,
+  "replies": 0,
+  "shares": 0,
+  "total_interactions": 0,
+  "views": 10,
+  "profile_visits": 0,
+  "follows": 0,
+  "navigation": 9,
   "interactions": 0,
-  "eng_rate": null
+  "eng_rate": 0.0
  }
 ]
