@@ -1,44 +1,26 @@
-# Latest review — 2026-11-01
+# Latest review — 2026-12-01
 
-### 1. Readout
-
-* **Data pool & currency:** The analysis relies on a tight pool of 63 eligible posts (48 within the past 12 months out of 962 total posts). By today’s standards, **likes (86.2%)** dominate raw interaction volume, while **shares (5.1%)** act as the primary active distribution engine—outpacing **saves (0.7%)** by more than 7x. Saves are currently an inactive metric for audience expansion.
-* **Format hierarchy:** Carousels lead in engagement rate at **13.02%** ($n=6$), followed closely by single images at **10.86%** ($n=13$). Reels average **4.89%** ($n=39$), indicating that while video represents our highest posting frequency, static and multi-slide visual storytelling delivers higher relative audience response per reach.
-* **Pillars & Categories:** **FOUNDER** narratives achieve the highest engagement rate at **12.62%** ($n=4$), followed by **EXPERIENCE** (**6.17%**, $n=5$), **KNOWLEDGE** (**6.13%**, $n=5$), and **ROUTE** (**5.51%**, $n=26$). Among primary categories with sufficient data, **CYCLING** leads at **8.48%** ($n=12$), outperforming broader **COSTA RICA** content (**3.58%**, $n=10$).
-* **Top Post Narrative Pattern:** Top-performing posts feature authentic personal endurance and scouting context—such as returning to racing at Moon Run Arenal (**14.81%** eng rate, reach 81) or midday heat adaptation on the coast (**18.37%** eng rate, reach 98).
-* **Timing & Reach:** Weekend posting captures peak distribution, led by Saturday (avg reach **581**, 11 total shares, $n=12$) and Friday (avg reach **284**, 11 total shares, $n=15$). Weekdays lag substantially (e.g., Monday avg reach **94**, 0 shares, $n=4$).
-* **Operational Alert:** The `photo_queue` currently sits at **0**, and **12 posts errored** over the past 90 days. Pipeline replenishment and token/API error resolution require immediate attention.
-
----
+### 1. Readout: The State of My Adventure Costa Rica
+The data reveals a clear shift: **Reach** is our current primary currency, with a distinct preference for **Carousel** formats (13.02% engagement) over Reels (5.06%). While our Founder-led content and Cycling/Multi-sport categories drive the highest engagement, our reach is currently peaking on Saturdays and during the 14:00 hour. We are effectively building a community of "knowledge seekers," as evidenced by the high performance of posts detailing the physical realities of training (e.g., "The salt on your skin is the real measure"). We are currently in a "quality over quantity" phase where reach is modest, but engagement rates remain robust.
 
 ### 2. Proposed Changes
+*   **REACH_FLOOR:** Maintain at **50**. With a small signal pool (67 eligible posts), increasing this would starve the learner of data; keeping it here ensures we continue to learn from our best-performing content.
+*   **HALFLIFE_DAYS:** Reduce from **90 to 60**. Our recent performance data (Q3/Q4 2026) is significantly more indicative of current audience behavior than 2017–2025 data. A shorter half-life will force the learner to prioritize recent trends.
+*   **SAVES_DEAD:** Maintain at **0.05**. Our current interaction mix shows `saved` at only 0.7%. This metric is currently too thin to serve as a reliable signal for content success; we should focus on `shares` (5.1%) and `eng_rate` instead.
+*   **Captioner Brief (BRAND_PROMPT):** Update to explicitly favor the "Founder’s Perspective" and "Technical Knowledge" pillars. The data shows that when we share specific, grounded observations—like the "steel bridges" or "midday training blocks"—engagement spikes. The brief should encourage the writer to lead with a "sensory hook" followed by a "technical insight."
 
-1. **Keep Learner Thresholds Unchanged (`REACH_FLOOR`: 50, `HALFLIFE_DAYS`: 90, `SAVES_DEAD`: 0.05)**
-   * *Data Justification:* With 48 eligible posts in the 12-month window, keeping `HALFLIFE_DAYS` at 90 prevents severe data starvation. `REACH_FLOOR` at 50 preserves valuable carousel and route data points (e.g., top posts with reach 52–57). `SAVES_DEAD` at 0.05 (5%) accurately reflects the current 0.7% save rate without needing threshold adjustments. Proposing zero threshold deltas is the correct choice under current thin data conditions.
+### 3. Experiments for the Next 30 Days
 
-2. **Refine Captioner Brief (`BRAND_PROMPT`) — Prioritize Founder Experience & Shareable Knowledge**
-   * *Data Justification:* `FOUNDER` content yields **12.62%** avg eng rate vs. `COSTA RICA` at **3.58%**. Furthermore, shares (**5.1%**) far exceed saves (**0.7%**).
-   * *Proposed Edit:* Adjust prompt guidance to lean into first-person scouting notes, physical preparation, and honest reflection on the terrain of My Adventure Costa Rica. Softly prompt for content sharing (sending to a training partner) rather than bookmarking for later. Use formal Spanish (*usted*) whenever regional phrasing is integrated.
+1.  **The "Saturday Carousel" Pivot:**
+    *   **Action:** Shift all Saturday posts to the Carousel format, focusing exclusively on the "FOUNDER" or "ROUTE" pillars.
+    *   **Metric:** Compare the `avg_reach` and `eng_rate` of these Saturday carousels against the current baseline of 544 reach/13% engagement.
+2.  **The 14:00 Window Test:**
+    *   **Action:** Move two high-value "KNOWLEDGE" pillar posts to the 14:00 CR time slot, as this slot currently shows our highest average reach (1,510).
+    *   **Metric:** Observe if the reach multiplier holds or if it was an outlier of the small sample size (n=2).
+3.  **The "Technical Hook" Experiment:**
+    *   **Action:** For all posts, replace general captions with a specific, sensory-technical hook (e.g., "The salt on your skin," "The mountain sets the pace").
+    *   **Metric:** Monitor `shares` and `eng_rate`. We are looking to move the `shares` needle above the current 5.1% average by providing content that feels like "insider knowledge."
 
-3. **Queue & Error Resolution Priority**
-   * *Data Justification:* `photo_queue` = 0; `errored_posts_90d` = 12.
-   * *Proposed Edit:* Audit scheduled asset pipeline and verify Instagram Graph API token permissions prior to initiating new prompt variations.
+***
 
----
-
-### 3. Experiments for Next 30 Days
-
-* **Experiment 1: Founder-Led Carousel Storytelling**
-  * **Hypothesis:** Combining our highest-performing pillar (**FOUNDER**, 12.62% eng rate) with our top format (**Carousel**, 13.02% eng rate) around **CYCLING** route scouting will exceed a 12.0% average engagement rate.
-  * **Metric:** Engagement Rate & Shares per post.
-  * **Scope:** 4 carousel posts over 30 days.
-
-* **Experiment 2: Weekend Publishing Concentration**
-  * **Hypothesis:** Scheduling high-value feature posts strictly on Friday and Saturday windows (Saturday avg reach **581** vs. weekday average reach **<220**) will increase average post reach by >35%.
-  * **Metric:** Average Reach per post.
-  * **Scope:** 8 posts (Fri/Sat schedule) over 30 days.
-
-* **Experiment 3: Peer-Share Hook Structure for KNOWLEDGE Posts**
-  * **Hypothesis:** Opening **KNOWLEDGE** captions with immediate personal physical reflections (e.g., midday heat, trail water crossings) rather than general advice will increase the share ratio beyond the current **5.1%** interaction baseline.
-  * **Metric:** Shares per Reach ratio.
-  * **Scope:** 4 KNOWLEDGE posts over 30 days.
+*Note: These recommendations are based on the provided dataset. I await your approval before updating the `autopost.py` logic or the `BRAND_PROMPT`.*

@@ -1,24 +1,24 @@
 {
  "stats": {
-  "generated": "2026-11-01",
+  "generated": "2026-12-01",
   "current_learner_thresholds": {
    "REACH_FLOOR": 50,
    "HALFLIFE_DAYS": 90,
    "SAVES_DEAD": 0.05
   },
   "min_age_days": 2,
-  "total_posts": 962,
-  "with_insights": 267,
-  "eligible": 63,
-  "eligible_recent_12mo": 48,
+  "total_posts": 988,
+  "with_insights": 291,
+  "eligible": 67,
+  "eligible_recent_12mo": 49,
   "date_range": [
    "2017-07-23",
-   "2026-10-30"
+   "2026-12-01"
   ],
   "interaction_mix_pct": {
    "saved": 0.7,
    "shares": 5.1,
-   "likes": 86.2,
+   "likes": 85.8,
    "comments": 3.5
   },
   "format_leaderboard": [
@@ -34,13 +34,13 @@
    },
    {
     "format": "reel",
-    "avg_eng_rate": 0.0489,
-    "n": 39
+    "avg_eng_rate": 0.0506,
+    "n": 40
    },
    {
     "format": "story",
-    "avg_eng_rate": 0.0314,
-    "n": 5
+    "avg_eng_rate": 0.0263,
+    "n": 8
    }
   ],
   "pillar_leaderboard": [
@@ -55,30 +55,40 @@
     "n": 5
    },
    {
-    "pillar": "KNOWLEDGE",
-    "avg_eng_rate": 0.0613,
-    "n": 5
+    "pillar": "ROUTE",
+    "avg_eng_rate": 0.0566,
+    "n": 27
    },
    {
-    "pillar": "ROUTE",
-    "avg_eng_rate": 0.0551,
-    "n": 26
+    "pillar": "KNOWLEDGE",
+    "avg_eng_rate": 0.0479,
+    "n": 6
+   },
+   {
+    "pillar": "EXPEDITION",
+    "avg_eng_rate": 0.0441,
+    "n": 1
+   },
+   {
+    "pillar": "SPORT",
+    "avg_eng_rate": 0.0192,
+    "n": 1
    }
   ],
   "category_leaderboard": [
    {
     "category": "MULTI-SPORT",
-    "avg_eng_rate": 0.1292,
-    "n": 2
+    "avg_eng_rate": 0.0934,
+    "n": 3
    },
    {
     "category": "CYCLING",
-    "avg_eng_rate": 0.0848,
-    "n": 12
+    "avg_eng_rate": 0.0838,
+    "n": 13
    },
    {
     "category": "RUNNING",
-    "avg_eng_rate": 0.0578,
+    "avg_eng_rate": 0.0579,
     "n": 13
    },
    {
@@ -93,8 +103,8 @@
    },
    {
     "category": "COSTA RICA",
-    "avg_eng_rate": 0.0358,
-    "n": 10
+    "avg_eng_rate": 0.0281,
+    "n": 12
    }
   ],
   "unlabeled_history_n": 23,
@@ -106,12 +116,6 @@
     "shares": 5
    },
    {
-    "hour_cr": 13,
-    "n": 1,
-    "avg_reach": 459,
-    "shares": 2
-   },
-   {
     "hour_cr": 8,
     "n": 4,
     "avg_reach": 405,
@@ -120,7 +124,7 @@
    {
     "hour_cr": 12,
     "n": 8,
-    "avg_reach": 354,
+    "avg_reach": 355,
     "shares": 6
    },
    {
@@ -130,21 +134,27 @@
     "shares": 10
    },
    {
-    "hour_cr": 11,
-    "n": 7,
-    "avg_reach": 280,
-    "shares": 6
-   },
-   {
     "hour_cr": 10,
     "n": 5,
     "avg_reach": 266,
     "shares": 2
    },
    {
+    "hour_cr": 13,
+    "n": 2,
+    "avg_reach": 256,
+    "shares": 2
+   },
+   {
+    "hour_cr": 11,
+    "n": 8,
+    "avg_reach": 252,
+    "shares": 6
+   },
+   {
     "hour_cr": 9,
     "n": 10,
-    "avg_reach": 212,
+    "avg_reach": 214,
     "shares": 1
    },
    {
@@ -160,21 +170,15 @@
     "shares": 2
    },
    {
+    "hour_cr": 6,
+    "n": 1,
+    "avg_reach": 142,
+    "shares": 0
+   },
+   {
     "hour_cr": 16,
     "n": 2,
     "avg_reach": 138,
-    "shares": 0
-   },
-   {
-    "hour_cr": 6,
-    "n": 1,
-    "avg_reach": 137,
-    "shares": 0
-   },
-   {
-    "hour_cr": 17,
-    "n": 2,
-    "avg_reach": 132,
     "shares": 0
    },
    {
@@ -184,6 +188,12 @@
     "shares": 2
    },
    {
+    "hour_cr": 17,
+    "n": 3,
+    "avg_reach": 115,
+    "shares": 0
+   },
+   {
     "hour_cr": 20,
     "n": 3,
     "avg_reach": 105,
@@ -191,34 +201,34 @@
    },
    {
     "hour_cr": 18,
-    "n": 6,
-    "avg_reach": 102,
+    "n": 7,
+    "avg_reach": 98,
     "shares": 0
    }
   ],
   "publish_weekday_leaderboard": [
    {
     "weekday": "Sat",
-    "n": 12,
-    "avg_reach": 581,
+    "n": 13,
+    "avg_reach": 544,
     "shares": 11
    },
    {
     "weekday": "Fri",
-    "n": 15,
-    "avg_reach": 284,
+    "n": 16,
+    "avg_reach": 270,
     "shares": 11
    },
    {
     "weekday": "Tue",
-    "n": 8,
-    "avg_reach": 220,
+    "n": 9,
+    "avg_reach": 202,
     "shares": 8
    },
    {
     "weekday": "Thu",
-    "n": 9,
-    "avg_reach": 187,
+    "n": 10,
+    "avg_reach": 176,
     "shares": 5
    },
    {
@@ -320,19 +330,19 @@
     "caption": "Cycling in Costa Rica is at its best when the road climbs out of the valley and lets the wind take over. I look for rout"
    },
    {
-    "date": "2026-08-15",
-    "format": "carousel",
+    "date": "2026-10-30",
+    "format": "reel",
     "pillar": "ROUTE",
-    "reach": 64,
-    "interactions": 7,
+    "reach": 52,
+    "interactions": 4,
     "shares": 0,
     "saved": 0,
-    "eng_rate": 0.1094,
-    "caption": "The routes that stay with you the longest are rarely the ones with trail markers. Scouting across these high, open pastu"
+    "eng_rate": 0.0769,
+    "caption": "The roads crossing Costa Rica’s mountain ridges lose elevation quickly. You start above 2,000 metres on cool asphalt, wo"
    }
   ],
-  "photo_queue": 0,
+  "photo_queue": 81,
   "errored_posts_90d": 12
  },
- "markdown": "### 1. Readout\n\n* **Data pool & currency:** The analysis relies on a tight pool of 63 eligible posts (48 within the past 12 months out of 962 total posts). By today’s standards, **likes (86.2%)** dominate raw interaction volume, while **shares (5.1%)** act as the primary active distribution engine—outpacing **saves (0.7%)** by more than 7x. Saves are currently an inactive metric for audience expansion.\n* **Format hierarchy:** Carousels lead in engagement rate at **13.02%** ($n=6$), followed closely by single images at **10.86%** ($n=13$). Reels average **4.89%** ($n=39$), indicating that while video represents our highest posting frequency, static and multi-slide visual storytelling delivers higher relative audience response per reach.\n* **Pillars & Categories:** **FOUNDER** narratives achieve the highest engagement rate at **12.62%** ($n=4$), followed by **EXPERIENCE** (**6.17%**, $n=5$), **KNOWLEDGE** (**6.13%**, $n=5$), and **ROUTE** (**5.51%**, $n=26$). Among primary categories with sufficient data, **CYCLING** leads at **8.48%** ($n=12$), outperforming broader **COSTA RICA** content (**3.58%**, $n=10$).\n* **Top Post Narrative Pattern:** Top-performing posts feature authentic personal endurance and scouting context—such as returning to racing at Moon Run Arenal (**14.81%** eng rate, reach 81) or midday heat adaptation on the coast (**18.37%** eng rate, reach 98).\n* **Timing & Reach:** Weekend posting captures peak distribution, led by Saturday (avg reach **581**, 11 total shares, $n=12$) and Friday (avg reach **284**, 11 total shares, $n=15$). Weekdays lag substantially (e.g., Monday avg reach **94**, 0 shares, $n=4$).\n* **Operational Alert:** The `photo_queue` currently sits at **0**, and **12 posts errored** over the past 90 days. Pipeline replenishment and token/API error resolution require immediate attention.\n\n---\n\n### 2. Proposed Changes\n\n1. **Keep Learner Thresholds Unchanged (`REACH_FLOOR`: 50, `HALFLIFE_DAYS`: 90, `SAVES_DEAD`: 0.05)**\n   * *Data Justification:* With 48 eligible posts in the 12-month window, keeping `HALFLIFE_DAYS` at 90 prevents severe data starvation. `REACH_FLOOR` at 50 preserves valuable carousel and route data points (e.g., top posts with reach 52–57). `SAVES_DEAD` at 0.05 (5%) accurately reflects the current 0.7% save rate without needing threshold adjustments. Proposing zero threshold deltas is the correct choice under current thin data conditions.\n\n2. **Refine Captioner Brief (`BRAND_PROMPT`) — Prioritize Founder Experience & Shareable Knowledge**\n   * *Data Justification:* `FOUNDER` content yields **12.62%** avg eng rate vs. `COSTA RICA` at **3.58%**. Furthermore, shares (**5.1%**) far exceed saves (**0.7%**).\n   * *Proposed Edit:* Adjust prompt guidance to lean into first-person scouting notes, physical preparation, and honest reflection on the terrain of My Adventure Costa Rica. Softly prompt for content sharing (sending to a training partner) rather than bookmarking for later. Use formal Spanish (*usted*) whenever regional phrasing is integrated.\n\n3. **Queue & Error Resolution Priority**\n   * *Data Justification:* `photo_queue` = 0; `errored_posts_90d` = 12.\n   * *Proposed Edit:* Audit scheduled asset pipeline and verify Instagram Graph API token permissions prior to initiating new prompt variations.\n\n---\n\n### 3. Experiments for Next 30 Days\n\n* **Experiment 1: Founder-Led Carousel Storytelling**\n  * **Hypothesis:** Combining our highest-performing pillar (**FOUNDER**, 12.62% eng rate) with our top format (**Carousel**, 13.02% eng rate) around **CYCLING** route scouting will exceed a 12.0% average engagement rate.\n  * **Metric:** Engagement Rate & Shares per post.\n  * **Scope:** 4 carousel posts over 30 days.\n\n* **Experiment 2: Weekend Publishing Concentration**\n  * **Hypothesis:** Scheduling high-value feature posts strictly on Friday and Saturday windows (Saturday avg reach **581** vs. weekday average reach **<220**) will increase average post reach by >35%.\n  * **Metric:** Average Reach per post.\n  * **Scope:** 8 posts (Fri/Sat schedule) over 30 days.\n\n* **Experiment 3: Peer-Share Hook Structure for KNOWLEDGE Posts**\n  * **Hypothesis:** Opening **KNOWLEDGE** captions with immediate personal physical reflections (e.g., midday heat, trail water crossings) rather than general advice will increase the share ratio beyond the current **5.1%** interaction baseline.\n  * **Metric:** Shares per Reach ratio.\n  * **Scope:** 4 KNOWLEDGE posts over 30 days."
+ "markdown": "### 1. Readout: The State of My Adventure Costa Rica\nThe data reveals a clear shift: **Reach** is our current primary currency, with a distinct preference for **Carousel** formats (13.02% engagement) over Reels (5.06%). While our Founder-led content and Cycling/Multi-sport categories drive the highest engagement, our reach is currently peaking on Saturdays and during the 14:00 hour. We are effectively building a community of \"knowledge seekers,\" as evidenced by the high performance of posts detailing the physical realities of training (e.g., \"The salt on your skin is the real measure\"). We are currently in a \"quality over quantity\" phase where reach is modest, but engagement rates remain robust.\n\n### 2. Proposed Changes\n*   **REACH_FLOOR:** Maintain at **50**. With a small signal pool (67 eligible posts), increasing this would starve the learner of data; keeping it here ensures we continue to learn from our best-performing content.\n*   **HALFLIFE_DAYS:** Reduce from **90 to 60**. Our recent performance data (Q3/Q4 2026) is significantly more indicative of current audience behavior than 2017–2025 data. A shorter half-life will force the learner to prioritize recent trends.\n*   **SAVES_DEAD:** Maintain at **0.05**. Our current interaction mix shows `saved` at only 0.7%. This metric is currently too thin to serve as a reliable signal for content success; we should focus on `shares` (5.1%) and `eng_rate` instead.\n*   **Captioner Brief (BRAND_PROMPT):** Update to explicitly favor the \"Founder’s Perspective\" and \"Technical Knowledge\" pillars. The data shows that when we share specific, grounded observations—like the \"steel bridges\" or \"midday training blocks\"—engagement spikes. The brief should encourage the writer to lead with a \"sensory hook\" followed by a \"technical insight.\"\n\n### 3. Experiments for the Next 30 Days\n\n1.  **The \"Saturday Carousel\" Pivot:**\n    *   **Action:** Shift all Saturday posts to the Carousel format, focusing exclusively on the \"FOUNDER\" or \"ROUTE\" pillars.\n    *   **Metric:** Compare the `avg_reach` and `eng_rate` of these Saturday carousels against the current baseline of 544 reach/13% engagement.\n2.  **The 14:00 Window Test:**\n    *   **Action:** Move two high-value \"KNOWLEDGE\" pillar posts to the 14:00 CR time slot, as this slot currently shows our highest average reach (1,510).\n    *   **Metric:** Observe if the reach multiplier holds or if it was an outlier of the small sample size (n=2).\n3.  **The \"Technical Hook\" Experiment:**\n    *   **Action:** For all posts, replace general captions with a specific, sensory-technical hook (e.g., \"The salt on your skin,\" \"The mountain sets the pace\").\n    *   **Metric:** Monitor `shares` and `eng_rate`. We are looking to move the `shares` needle above the current 5.1% average by providing content that feels like \"insider knowledge.\"\n\n***\n\n*Note: These recommendations are based on the provided dataset. I await your approval before updating the `autopost.py` logic or the `BRAND_PROMPT`.*"
 }
