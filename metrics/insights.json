@@ -12614,17 +12614,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "COUNTRY",
-  "reach": 27,
+  "reach": 28,
   "likes": 3,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 3,
-  "views": 71,
+  "views": 77,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 3,
-  "eng_rate": 0.1111
+  "eng_rate": 0.1071
  },
  {
   "id": "18121931386960587",
@@ -12688,17 +12688,17 @@
   "format": "single",
   "category": "COSTA RICA",
   "pillar": "FIELD",
-  "reach": 26,
+  "reach": 27,
   "likes": 4,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 4,
-  "views": 45,
+  "views": 47,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 4,
-  "eng_rate": 0.1538
+  "eng_rate": 0.1481
  },
  {
   "id": "18114958868352961",
@@ -12799,17 +12799,17 @@
   "format": "single",
   "category": "COSTA RICA",
   "pillar": "PEOPLE",
-  "reach": 31,
+  "reach": 32,
   "likes": 5,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 5,
-  "views": 44,
+  "views": 45,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 5,
-  "eng_rate": 0.1613
+  "eng_rate": 0.1562
  },
  {
   "id": "18132127108862502",
@@ -12836,17 +12836,17 @@
   "format": "single",
   "category": "COSTA RICA",
   "pillar": "COUNTRY",
-  "reach": 15,
+  "reach": 17,
   "likes": 3,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 3,
-  "views": 24,
+  "views": 28,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 3,
-  "eng_rate": 0.2
+  "eng_rate": 0.1765
  },
  {
   "id": "17958920427276471",
@@ -12873,17 +12873,17 @@
   "format": "carousel",
   "category": "CYCLING",
   "pillar": "EXPEDITION",
-  "reach": 14,
+  "reach": 15,
   "likes": 4,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 4,
-  "views": 39,
+  "views": 40,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 4,
-  "eng_rate": 0.2857
+  "eng_rate": 0.2667
  },
  {
   "id": "17949387621369268",
@@ -12902,5 +12902,35 @@
   "navigation": 9,
   "interactions": 0,
   "eng_rate": 0.0
+ },
+ {
+  "id": "18120678301820994",
+  "date": "2026-12-03",
+  "base": "lib-cr-arenal-first-light-1",
+  "format": "carousel",
+  "category": "COSTA RICA",
+  "pillar": "FIELD",
+  "reach": 1,
+  "likes": 0,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 0,
+  "views": 5,
+  "profile_visits": 0,
+  "follows": 0,
+  "interactions": 0,
+  "eng_rate": 0.0
+ },
+ {
+  "id": "17915217549483236",
+  "date": "2026-12-03",
+  "base": "lib-cr-arenal-first-light-1-story",
+  "format": "story",
+  "category": "COSTA RICA",
+  "pillar": "FIELD",
+  "error": "(#10) Not enough viewers for the media to show insights",
+  "interactions": 0,
+  "eng_rate": null
  }
 ]
