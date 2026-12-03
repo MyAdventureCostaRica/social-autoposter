@@ -9254,5 +9254,25 @@
   "category": "CYCLING",
   "pillar": "EXPEDITION",
   "caption": "A shoreline built of millions of crushed shells sits 10 minutes south of the fishing village of Brasilito.\n\nThis is wher"
+ },
+ {
+  "id": "18120678301820994",
+  "date": "2026-12-03",
+  "ts": "2026-12-03T15:33:29",
+  "base": "lib-cr-arenal-first-light-1",
+  "format": "carousel",
+  "category": "COSTA RICA",
+  "pillar": "FIELD",
+  "caption": "Arenal is a young volcano, formed about 7,000 years ago.\n\nFor centuries, it remained quiet and covered in forest. This c"
+ },
+ {
+  "id": "17915217549483236",
+  "date": "2026-12-03",
+  "ts": "2026-12-03T15:33:29",
+  "base": "lib-cr-arenal-first-light-1-story",
+  "format": "story",
+  "category": "COSTA RICA",
+  "pillar": "FIELD",
+  "caption": "Arenal is a young volcano, formed about 7,000 years ago.\n\nFor centuries, it remained quiet and covered in forest. This c"
  }
 ]
