@@ -9275,5 +9275,25 @@
   "category": "COSTA RICA",
   "pillar": "FIELD",
   "caption": "Arenal is a young volcano, formed about 7,000 years ago.\n\nFor centuries, it remained quiet and covered in forest. This c"
+ },
+ {
+  "id": "17999909991053972",
+  "date": "2026-12-05",
+  "ts": "2026-12-05T15:17:22",
+  "base": "lib-cr-curassow",
+  "format": "single",
+  "category": "COSTA RICA",
+  "pillar": "FIELD",
+  "caption": "In Costa Rica, the low booming of a male great curassow begins in February.\n\nA calling bout usually lasts about 35 minut"
+ },
+ {
+  "id": "18104918555448841",
+  "date": "2026-12-05",
+  "ts": "2026-12-05T15:17:22",
+  "base": "lib-cr-curassow-story",
+  "format": "story",
+  "category": "COSTA RICA",
+  "pillar": "FIELD",
+  "caption": "In Costa Rica, the low booming of a male great curassow begins in February.\n\nA calling bout usually lasts about 35 minut"
  }
 ]
