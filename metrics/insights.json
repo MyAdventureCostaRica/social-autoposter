@@ -12657,7 +12657,7 @@
   "saved": 0,
   "shares": 0,
   "total_interactions": 4,
-  "views": 72,
+  "views": 73,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 4,
@@ -12836,17 +12836,17 @@
   "format": "single",
   "category": "COSTA RICA",
   "pillar": "COUNTRY",
-  "reach": 20,
+  "reach": 21,
   "likes": 3,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 3,
-  "views": 33,
+  "views": 35,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 3,
-  "eng_rate": 0.15
+  "eng_rate": 0.1429
  },
  {
   "id": "17958920427276471",
@@ -12910,17 +12910,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "FIELD",
-  "reach": 16,
+  "reach": 17,
   "likes": 2,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 2,
-  "views": 46,
+  "views": 48,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 2,
-  "eng_rate": 0.125
+  "eng_rate": 0.1176
  },
  {
   "id": "17915217549483236",
@@ -12947,17 +12947,17 @@
   "format": "single",
   "category": "COSTA RICA",
   "pillar": "FIELD",
-  "reach": 7,
+  "reach": 9,
   "likes": 1,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 1,
-  "views": 13,
+  "views": 16,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 1,
-  "eng_rate": 0.1429
+  "eng_rate": 0.1111
  },
  {
   "id": "18104918555448841",
@@ -12976,5 +12976,35 @@
   "navigation": 13,
   "interactions": 2,
   "eng_rate": 0.1429
+ },
+ {
+  "id": "18029475803939102",
+  "date": "2026-12-06",
+  "base": "lib-cr-river-crossing-3",
+  "format": "single",
+  "category": "CYCLING",
+  "pillar": "SPORT",
+  "reach": 0,
+  "likes": 0,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 0,
+  "views": 2,
+  "profile_visits": 0,
+  "follows": 0,
+  "interactions": 0,
+  "eng_rate": null
+ },
+ {
+  "id": "18132814351892293",
+  "date": "2026-12-06",
+  "base": "lib-cr-river-crossing-3-story",
+  "format": "story",
+  "category": "CYCLING",
+  "pillar": "SPORT",
+  "error": "(#10) Not enough viewers for the media to show insights",
+  "interactions": 0,
+  "eng_rate": null
  }
 ]
