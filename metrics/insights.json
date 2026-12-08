@@ -12688,7 +12688,7 @@
   "format": "single",
   "category": "COSTA RICA",
   "pillar": "FIELD",
-  "reach": 32,
+  "reach": 39,
   "likes": 4,
   "comments": 0,
   "saved": 0,
@@ -12698,7 +12698,7 @@
   "profile_visits": 0,
   "follows": 0,
   "interactions": 4,
-  "eng_rate": 0.125
+  "eng_rate": 0.1026
  },
  {
   "id": "18114958868352961",
@@ -12799,17 +12799,17 @@
   "format": "single",
   "category": "COSTA RICA",
   "pillar": "PEOPLE",
-  "reach": 34,
+  "reach": 35,
   "likes": 5,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 5,
-  "views": 48,
+  "views": 49,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 5,
-  "eng_rate": 0.1471
+  "eng_rate": 0.1429
  },
  {
   "id": "18132127108862502",
@@ -12984,17 +12984,17 @@
   "format": "single",
   "category": "CYCLING",
   "pillar": "SPORT",
-  "reach": 16,
+  "reach": 17,
   "likes": 3,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 3,
-  "views": 32,
+  "views": 33,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 3,
-  "eng_rate": 0.1875
+  "eng_rate": 0.1765
  },
  {
   "id": "18132814351892293",
@@ -13011,6 +13011,43 @@
   "profile_visits": 0,
   "follows": 0,
   "navigation": 14,
+  "interactions": 0,
+  "eng_rate": 0.0
+ },
+ {
+  "id": "18447503656180905",
+  "date": "2026-12-08",
+  "base": "lib-cr-guanacaste-coast-3",
+  "format": "carousel",
+  "category": "COSTA RICA",
+  "pillar": "FIELD",
+  "reach": 1,
+  "likes": 0,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 0,
+  "views": 5,
+  "profile_visits": 0,
+  "follows": 0,
+  "interactions": 0,
+  "eng_rate": 0.0
+ },
+ {
+  "id": "17965234869266175",
+  "date": "2026-12-08",
+  "base": "lib-cr-guanacaste-coast-3-story",
+  "format": "story",
+  "category": "COSTA RICA",
+  "pillar": "FIELD",
+  "reach": 5,
+  "replies": 0,
+  "shares": 0,
+  "total_interactions": 0,
+  "views": 10,
+  "profile_visits": 0,
+  "follows": 0,
+  "navigation": 4,
   "interactions": 0,
   "eng_rate": 0.0
  }
