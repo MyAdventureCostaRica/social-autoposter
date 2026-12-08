@@ -12688,17 +12688,17 @@
   "format": "single",
   "category": "COSTA RICA",
   "pillar": "FIELD",
-  "reach": 30,
+  "reach": 32,
   "likes": 4,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 4,
-  "views": 50,
+  "views": 51,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 4,
-  "eng_rate": 0.1333
+  "eng_rate": 0.125
  },
  {
   "id": "18114958868352961",
@@ -12873,17 +12873,17 @@
   "format": "carousel",
   "category": "CYCLING",
   "pillar": "EXPEDITION",
-  "reach": 16,
+  "reach": 17,
   "likes": 5,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 5,
-  "views": 47,
+  "views": 48,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 5,
-  "eng_rate": 0.3125
+  "eng_rate": 0.2941
  },
  {
   "id": "17949387621369268",
@@ -12910,17 +12910,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "FIELD",
-  "reach": 20,
+  "reach": 21,
   "likes": 2,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 2,
-  "views": 53,
+  "views": 55,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 2,
-  "eng_rate": 0.1
+  "eng_rate": 0.0952
  },
  {
   "id": "17915217549483236",
