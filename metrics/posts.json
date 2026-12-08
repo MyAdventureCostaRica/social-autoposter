@@ -9317,5 +9317,25 @@
   "category": "CYCLING",
   "pillar": "SPORT",
   "caption": "Riding gravel out of the Cordillera de Tilar\u00e1n toward the Gulf of Nicoya means dropping through changing weather in a si"
+ },
+ {
+  "id": "18447503656180905",
+  "date": "2026-12-08",
+  "ts": "2026-12-08T15:22:08",
+  "base": "lib-cr-guanacaste-coast-3",
+  "format": "carousel",
+  "category": "COSTA RICA",
+  "pillar": "FIELD",
+  "caption": "Tropical dry forest is the most endangered of the habitats that once covered Mesoamerica.\n\nAlong the north Pacific coast"
+ },
+ {
+  "id": "17965234869266175",
+  "date": "2026-12-08",
+  "ts": "2026-12-08T15:22:08",
+  "base": "lib-cr-guanacaste-coast-3-story",
+  "format": "story",
+  "category": "COSTA RICA",
+  "pillar": "FIELD",
+  "caption": "Tropical dry forest is the most endangered of the habitats that once covered Mesoamerica.\n\nAlong the north Pacific coast"
  }
 ]
