@@ -12725,7 +12725,7 @@
   "format": "single",
   "category": "CYCLING",
   "pillar": "SPORT",
-  "reach": 39,
+  "reach": 40,
   "likes": 4,
   "comments": 0,
   "saved": 0,
@@ -12735,7 +12735,7 @@
   "profile_visits": 0,
   "follows": 0,
   "interactions": 4,
-  "eng_rate": 0.1026
+  "eng_rate": 0.1
  },
  {
   "id": "18115925888062220",
@@ -12762,17 +12762,17 @@
   "format": "single",
   "category": "COSTA RICA",
   "pillar": "COUNTRY",
-  "reach": 18,
+  "reach": 19,
   "likes": 2,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 2,
-  "views": 49,
+  "views": 50,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 2,
-  "eng_rate": 0.1111
+  "eng_rate": 0.1053
  },
  {
   "id": "18122856764084318",
@@ -12910,17 +12910,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "FIELD",
-  "reach": 21,
+  "reach": 24,
   "likes": 2,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 2,
-  "views": 57,
+  "views": 61,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 2,
-  "eng_rate": 0.0952
+  "eng_rate": 0.0833
  },
  {
   "id": "17915217549483236",
@@ -12947,17 +12947,17 @@
   "format": "single",
   "category": "COSTA RICA",
   "pillar": "FIELD",
-  "reach": 12,
+  "reach": 13,
   "likes": 1,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 1,
-  "views": 18,
+  "views": 20,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 1,
-  "eng_rate": 0.0833
+  "eng_rate": 0.0769
  },
  {
   "id": "18104918555448841",
@@ -12984,7 +12984,7 @@
   "format": "single",
   "category": "CYCLING",
   "pillar": "SPORT",
-  "reach": 17,
+  "reach": 18,
   "likes": 3,
   "comments": 0,
   "saved": 0,
@@ -12994,7 +12994,7 @@
   "profile_visits": 0,
   "follows": 0,
   "interactions": 3,
-  "eng_rate": 0.1765
+  "eng_rate": 0.1667
  },
  {
   "id": "18132814351892293",
@@ -13021,17 +13021,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "FIELD",
-  "reach": 8,
-  "likes": 3,
-  "comments": 0,
+  "reach": 11,
+  "likes": 4,
+  "comments": 1,
   "saved": 0,
   "shares": 0,
-  "total_interactions": 3,
-  "views": 29,
+  "total_interactions": 5,
+  "views": 47,
   "profile_visits": 0,
   "follows": 0,
-  "interactions": 3,
-  "eng_rate": 0.375
+  "interactions": 5,
+  "eng_rate": 0.4545
  },
  {
   "id": "17965234869266175",
