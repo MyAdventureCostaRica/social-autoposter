@@ -9244,5 +9244,72 @@
     "value": 7
    }
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "metric": "followers",
+  "total": 578,
+  "countries": [
+   {
+    "code": "CR",
+    "pct": 51.2,
+    "value": 296
+   },
+   {
+    "code": "US",
+    "pct": 13.5,
+    "value": 78
+   },
+   {
+    "code": "GB",
+    "pct": 4.2,
+    "value": 24
+   },
+   {
+    "code": "CA",
+    "pct": 2.9,
+    "value": 17
+   },
+   {
+    "code": "ES",
+    "pct": 2.4,
+    "value": 14
+   },
+   {
+    "code": "BR",
+    "pct": 2.2,
+    "value": 13
+   },
+   {
+    "code": "IT",
+    "pct": 1.9,
+    "value": 11
+   },
+   {
+    "code": "AU",
+    "pct": 1.9,
+    "value": 11
+   },
+   {
+    "code": "MX",
+    "pct": 1.7,
+    "value": 10
+   },
+   {
+    "code": "FR",
+    "pct": 1.4,
+    "value": 8
+   },
+   {
+    "code": "CO",
+    "pct": 1.4,
+    "value": 8
+   },
+   {
+    "code": "CH",
+    "pct": 1.2,
+    "value": 7
+   }
+  ]
  }
 ]

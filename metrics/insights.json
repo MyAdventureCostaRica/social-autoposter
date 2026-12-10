@@ -12910,17 +12910,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "FIELD",
-  "reach": 24,
+  "reach": 25,
   "likes": 2,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 2,
-  "views": 61,
+  "views": 68,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 2,
-  "eng_rate": 0.0833
+  "eng_rate": 0.08
  },
  {
   "id": "17915217549483236",
@@ -12984,7 +12984,7 @@
   "format": "single",
   "category": "CYCLING",
   "pillar": "SPORT",
-  "reach": 18,
+  "reach": 19,
   "likes": 3,
   "comments": 0,
   "saved": 0,
@@ -12994,7 +12994,7 @@
   "profile_visits": 0,
   "follows": 0,
   "interactions": 3,
-  "eng_rate": 0.1667
+  "eng_rate": 0.1579
  },
  {
   "id": "18132814351892293",
@@ -13021,17 +13021,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "FIELD",
-  "reach": 11,
+  "reach": 12,
   "likes": 4,
   "comments": 1,
   "saved": 0,
   "shares": 0,
   "total_interactions": 5,
-  "views": 47,
+  "views": 51,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 5,
-  "eng_rate": 0.4545
+  "eng_rate": 0.4167
  },
  {
   "id": "17965234869266175",
@@ -13050,5 +13050,35 @@
   "navigation": 4,
   "interactions": 0,
   "eng_rate": 0.0
+ },
+ {
+  "id": "18104731190385919",
+  "date": "2026-12-10",
+  "base": "lib-cr-the-bike",
+  "format": "single",
+  "category": "CYCLING",
+  "pillar": "SPORT",
+  "reach": 0,
+  "likes": 0,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 0,
+  "views": 0,
+  "profile_visits": 0,
+  "follows": 0,
+  "interactions": 0,
+  "eng_rate": null
+ },
+ {
+  "id": "18121725602045914",
+  "date": "2026-12-10",
+  "base": "lib-cr-the-bike-story",
+  "format": "story",
+  "category": "CYCLING",
+  "pillar": "SPORT",
+  "error": "(#10) Not enough viewers for the media to show insights",
+  "interactions": 0,
+  "eng_rate": null
  }
 ]
