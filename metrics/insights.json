@@ -12910,17 +12910,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "FIELD",
-  "reach": 25,
-  "likes": 2,
+  "reach": 26,
+  "likes": 3,
   "comments": 0,
   "saved": 0,
   "shares": 0,
-  "total_interactions": 2,
-  "views": 68,
+  "total_interactions": 3,
+  "views": 69,
   "profile_visits": 0,
   "follows": 0,
-  "interactions": 2,
-  "eng_rate": 0.08
+  "interactions": 3,
+  "eng_rate": 0.1154
  },
  {
   "id": "17915217549483236",
@@ -13022,16 +13022,16 @@
   "category": "COSTA RICA",
   "pillar": "FIELD",
   "reach": 12,
-  "likes": 4,
+  "likes": 5,
   "comments": 1,
   "saved": 0,
   "shares": 0,
-  "total_interactions": 5,
+  "total_interactions": 6,
   "views": 51,
   "profile_visits": 0,
   "follows": 0,
-  "interactions": 5,
-  "eng_rate": 0.4167
+  "interactions": 6,
+  "eng_rate": 0.5
  },
  {
   "id": "17965234869266175",
@@ -13058,17 +13058,17 @@
   "format": "single",
   "category": "CYCLING",
   "pillar": "SPORT",
-  "reach": 0,
-  "likes": 0,
+  "reach": 10,
+  "likes": 2,
   "comments": 0,
   "saved": 0,
   "shares": 0,
-  "total_interactions": 0,
-  "views": 2,
+  "total_interactions": 2,
+  "views": 17,
   "profile_visits": 0,
   "follows": 0,
-  "interactions": 0,
-  "eng_rate": null
+  "interactions": 2,
+  "eng_rate": 0.2
  },
  {
   "id": "18121725602045914",
@@ -13077,8 +13077,15 @@
   "format": "story",
   "category": "CYCLING",
   "pillar": "SPORT",
-  "error": "(#10) Not enough viewers for the media to show insights",
+  "reach": 15,
+  "replies": 0,
+  "shares": 0,
+  "total_interactions": 0,
+  "views": 19,
+  "profile_visits": 0,
+  "follows": 0,
+  "navigation": 17,
   "interactions": 0,
-  "eng_rate": null
+  "eng_rate": 0.0
  }
 ]
