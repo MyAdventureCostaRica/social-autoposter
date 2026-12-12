@@ -9359,5 +9359,25 @@
   "category": "CYCLING",
   "pillar": "SPORT",
   "caption": "Costa Rica has one of the densest road networks in the world, but very little of it is paved.\n\nOf the country's 44,525 k"
+ },
+ {
+  "id": "18097564163689699",
+  "date": "2026-12-12",
+  "ts": "2026-12-12T07:46:01",
+  "base": "lib-cr-costa-rica-flag",
+  "format": "single",
+  "category": "COSTA RICA",
+  "pillar": "COUNTRY",
+  "caption": "Pac\u00edfica Fern\u00e1ndez Oreamuno suggested the design for Costa Rica\u2019s flag in 1848. She was the wife of President Jos\u00e9 Mar\u00eda"
+ },
+ {
+  "id": "18082088669724576",
+  "date": "2026-12-12",
+  "ts": "2026-12-12T07:46:01",
+  "base": "lib-cr-costa-rica-flag-story",
+  "format": "story",
+  "category": "COSTA RICA",
+  "pillar": "COUNTRY",
+  "caption": "Pac\u00edfica Fern\u00e1ndez Oreamuno suggested the design for Costa Rica\u2019s flag in 1848. She was the wife of President Jos\u00e9 Mar\u00eda"
  }
 ]
