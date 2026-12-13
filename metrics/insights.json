@@ -12879,7 +12879,7 @@
   "saved": 0,
   "shares": 0,
   "total_interactions": 5,
-  "views": 51,
+  "views": 52,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 5,
@@ -12910,17 +12910,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "FIELD",
-  "reach": 27,
+  "reach": 28,
   "likes": 3,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 3,
-  "views": 74,
+  "views": 75,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 3,
-  "eng_rate": 0.1111
+  "eng_rate": 0.1071
  },
  {
   "id": "17915217549483236",
@@ -13132,17 +13132,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "PEOPLE",
-  "reach": 0,
-  "likes": 0,
+  "reach": 8,
+  "likes": 1,
   "comments": 0,
   "saved": 0,
   "shares": 0,
-  "total_interactions": 0,
-  "views": 1,
+  "total_interactions": 1,
+  "views": 15,
   "profile_visits": 0,
   "follows": 0,
-  "interactions": 0,
-  "eng_rate": null
+  "interactions": 1,
+  "eng_rate": 0.125
  },
  {
   "id": "18205841422378914",
@@ -13151,8 +13151,15 @@
   "format": "story",
   "category": "COSTA RICA",
   "pillar": "PEOPLE",
-  "error": "(#10) Not enough viewers for the media to show insights",
+  "reach": 19,
+  "replies": 0,
+  "shares": 0,
+  "total_interactions": 0,
+  "views": 23,
+  "profile_visits": 0,
+  "follows": 0,
+  "navigation": 21,
   "interactions": 0,
-  "eng_rate": null
+  "eng_rate": 0.0
  }
 ]
