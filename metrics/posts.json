@@ -9401,5 +9401,25 @@
   "category": "COSTA RICA",
   "pillar": "PEOPLE",
   "caption": "On 20 December 1872, the ship Lizzie reached Lim\u00f3n with 123 Jamaican workers aboard. They came to work on the railway li"
+ },
+ {
+  "id": "18663041275043539",
+  "date": "2026-12-15",
+  "ts": "2026-12-15T12:07:03",
+  "base": "lib-cr-lake-arenal-1",
+  "format": "carousel",
+  "category": "COSTA RICA",
+  "pillar": "COUNTRY",
+  "caption": "By 1979, the construction of the Arenal dam flooded this valley, making the existing body of water 3 times bigger.\n\nThe "
+ },
+ {
+  "id": "18403448764164770",
+  "date": "2026-12-15",
+  "ts": "2026-12-15T12:07:03",
+  "base": "lib-cr-lake-arenal-1-story",
+  "format": "story",
+  "category": "COSTA RICA",
+  "pillar": "COUNTRY",
+  "caption": "By 1979, the construction of the Arenal dam flooded this valley, making the existing body of water 3 times bigger.\n\nThe "
  }
 ]
