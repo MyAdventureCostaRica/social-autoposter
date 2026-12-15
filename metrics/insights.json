@@ -12910,17 +12910,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "FIELD",
-  "reach": 28,
+  "reach": 29,
   "likes": 3,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 3,
-  "views": 80,
+  "views": 81,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 3,
-  "eng_rate": 0.1071
+  "eng_rate": 0.1034
  },
  {
   "id": "17915217549483236",
@@ -13139,7 +13139,7 @@
   "shares": 0,
   "total_interactions": 4,
   "views": 25,
-  "profile_visits": 0,
+  "profile_visits": 1,
   "follows": 0,
   "interactions": 4,
   "eng_rate": 0.3636
@@ -13169,17 +13169,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "COUNTRY",
-  "reach": 1,
-  "likes": 0,
+  "reach": 4,
+  "likes": 1,
   "comments": 0,
   "saved": 0,
   "shares": 0,
-  "total_interactions": 0,
-  "views": 5,
+  "total_interactions": 1,
+  "views": 11,
   "profile_visits": 0,
   "follows": 0,
-  "interactions": 0,
-  "eng_rate": 0.0
+  "interactions": 1,
+  "eng_rate": 0.25
  },
  {
   "id": "18403448764164770",
@@ -13188,8 +13188,15 @@
   "format": "story",
   "category": "COSTA RICA",
   "pillar": "COUNTRY",
-  "error": "(#10) Not enough viewers for the media to show insights",
+  "reach": 17,
+  "replies": 0,
+  "shares": 0,
+  "total_interactions": 0,
+  "views": 20,
+  "profile_visits": 0,
+  "follows": 0,
+  "navigation": 17,
   "interactions": 0,
-  "eng_rate": null
+  "eng_rate": 0.0
  }
 ]
