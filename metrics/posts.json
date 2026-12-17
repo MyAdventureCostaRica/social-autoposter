@@ -9422,5 +9422,25 @@
   "category": "COSTA RICA",
   "pillar": "COUNTRY",
   "caption": "By 1979, the construction of the Arenal dam flooded this valley, making the existing body of water 3 times bigger.\n\nThe "
+ },
+ {
+  "id": "17997750942100515",
+  "date": "2026-12-17",
+  "ts": "2026-12-17T15:20:14",
+  "base": "lib-gr-santa-teresa",
+  "format": "single",
+  "category": "GRAVEL",
+  "pillar": "EXPEDITION",
+  "caption": "Santa Teresa sits at the Pacific tip of the Nicoya Peninsula, where the dirt road from the inner gulf finally meets open"
+ },
+ {
+  "id": "18113225999254103",
+  "date": "2026-12-17",
+  "ts": "2026-12-17T15:20:14",
+  "base": "lib-gr-santa-teresa-story",
+  "format": "story",
+  "category": "GRAVEL",
+  "pillar": "EXPEDITION",
+  "caption": "Santa Teresa sits at the Pacific tip of the Nicoya Peninsula, where the dirt road from the inner gulf finally meets open"
  }
 ]
