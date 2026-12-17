@@ -9721,8 +9721,8 @@
   "countries": [
    {
     "code": "CR",
-    "pct": 51.3,
-    "value": 296
+    "pct": 51.5,
+    "value": 297
    },
    {
     "code": "US",
@@ -9765,17 +9765,17 @@
     "value": 10
    },
    {
-    "code": "CO",
-    "pct": 1.4,
-    "value": 8
-   },
-   {
     "code": "FR",
     "pct": 1.2,
     "value": 7
    },
    {
     "code": "CH",
+    "pct": 1.2,
+    "value": 7
+   },
+   {
+    "code": "CO",
     "pct": 1.2,
     "value": 7
    }
