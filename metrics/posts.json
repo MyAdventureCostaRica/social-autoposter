@@ -9443,5 +9443,25 @@
   "category": "GRAVEL",
   "pillar": "EXPEDITION",
   "caption": "Santa Teresa sits at the Pacific tip of the Nicoya Peninsula, where the dirt road from the inner gulf finally meets open"
+ },
+ {
+  "id": "17967666216257901",
+  "date": "2026-12-19",
+  "ts": "2026-12-19T15:21:58",
+  "base": "lib-cr-ma-morning-1",
+  "format": "carousel",
+  "category": "COSTA RICA",
+  "pillar": "FIELD",
+  "caption": "Costa Rica has about 50 hummingbird species.\n\nManuel Antonio is Costa Rica's smallest national park, covering 1,983 ha o"
+ },
+ {
+  "id": "18395120179227780",
+  "date": "2026-12-19",
+  "ts": "2026-12-19T15:21:58",
+  "base": "lib-cr-ma-morning-1-story",
+  "format": "story",
+  "category": "COSTA RICA",
+  "pillar": "FIELD",
+  "caption": "Costa Rica has about 50 hummingbird species.\n\nManuel Antonio is Costa Rica's smallest national park, covering 1,983 ha o"
  }
 ]
