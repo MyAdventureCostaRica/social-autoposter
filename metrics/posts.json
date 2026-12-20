@@ -9464,5 +9464,25 @@
   "category": "COSTA RICA",
   "pillar": "FIELD",
   "caption": "Costa Rica has about 50 hummingbird species.\n\nManuel Antonio is Costa Rica's smallest national park, covering 1,983 ha o"
+ },
+ {
+  "id": "17950674162369857",
+  "date": "2026-12-20",
+  "ts": "2026-12-20T15:17:34",
+  "base": "lib-cr-ma-potoo",
+  "format": "single",
+  "category": "COSTA RICA",
+  "pillar": "FIELD",
+  "caption": "A potoo can watch you with its eyes closed.\n\nBy day, this night bird sits upright and motionless on top of a broken bran"
+ },
+ {
+  "id": "18152305399604439",
+  "date": "2026-12-20",
+  "ts": "2026-12-20T15:17:34",
+  "base": "lib-cr-ma-potoo-story",
+  "format": "story",
+  "category": "COSTA RICA",
+  "pillar": "FIELD",
+  "caption": "A potoo can watch you with its eyes closed.\n\nBy day, this night bird sits upright and motionless on top of a broken bran"
  }
 ]
