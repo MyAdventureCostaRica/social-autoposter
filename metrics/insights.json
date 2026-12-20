@@ -12984,17 +12984,17 @@
   "format": "single",
   "category": "CYCLING",
   "pillar": "SPORT",
-  "reach": 24,
+  "reach": 25,
   "likes": 3,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 3,
-  "views": 44,
+  "views": 48,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 3,
-  "eng_rate": 0.125
+  "eng_rate": 0.12
  },
  {
   "id": "18132814351892293",
@@ -13021,17 +13021,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "FIELD",
-  "reach": 19,
+  "reach": 20,
   "likes": 5,
   "comments": 2,
   "saved": 0,
   "shares": 0,
   "total_interactions": 7,
-  "views": 79,
+  "views": 81,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 7,
-  "eng_rate": 0.3684
+  "eng_rate": 0.35
  },
  {
   "id": "17965234869266175",
@@ -13169,17 +13169,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "COUNTRY",
-  "reach": 21,
+  "reach": 23,
   "likes": 4,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 4,
-  "views": 53,
+  "views": 58,
   "profile_visits": 1,
   "follows": 0,
   "interactions": 4,
-  "eng_rate": 0.1905
+  "eng_rate": 0.1739
  },
  {
   "id": "18403448764164770",
@@ -13206,17 +13206,17 @@
   "format": "single",
   "category": "GRAVEL",
   "pillar": "EXPEDITION",
-  "reach": 16,
+  "reach": 18,
   "likes": 2,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 2,
-  "views": 31,
+  "views": 37,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 2,
-  "eng_rate": 0.125
+  "eng_rate": 0.1111
  },
  {
   "id": "18113225999254103",
@@ -13243,17 +13243,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "FIELD",
-  "reach": 5,
-  "likes": 2,
+  "reach": 16,
+  "likes": 3,
   "comments": 0,
   "saved": 0,
   "shares": 0,
-  "total_interactions": 2,
-  "views": 13,
+  "total_interactions": 3,
+  "views": 43,
   "profile_visits": 0,
   "follows": 0,
-  "interactions": 2,
-  "eng_rate": 0.4
+  "interactions": 3,
+  "eng_rate": 0.1875
  },
  {
   "id": "18395120179227780",
@@ -13272,5 +13272,35 @@
   "navigation": 5,
   "interactions": 0,
   "eng_rate": 0.0
+ },
+ {
+  "id": "17950674162369857",
+  "date": "2026-12-20",
+  "base": "lib-cr-ma-potoo",
+  "format": "single",
+  "category": "COSTA RICA",
+  "pillar": "FIELD",
+  "reach": 3,
+  "likes": 0,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 0,
+  "views": 8,
+  "profile_visits": 0,
+  "follows": 0,
+  "interactions": 0,
+  "eng_rate": 0.0
+ },
+ {
+  "id": "18152305399604439",
+  "date": "2026-12-20",
+  "base": "lib-cr-ma-potoo-story",
+  "format": "story",
+  "category": "COSTA RICA",
+  "pillar": "FIELD",
+  "error": "(#10) Not enough viewers for the media to show insights",
+  "interactions": 0,
+  "eng_rate": null
  }
 ]
