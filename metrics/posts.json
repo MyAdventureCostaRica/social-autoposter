@@ -9485,5 +9485,25 @@
   "category": "COSTA RICA",
   "pillar": "FIELD",
   "caption": "A potoo can watch you with its eyes closed.\n\nBy day, this night bird sits upright and motionless on top of a broken bran"
+ },
+ {
+  "id": "18110655380259168",
+  "date": "2026-12-22",
+  "ts": "2026-12-22T15:20:54",
+  "base": "lib-cr-tilaran-run-1",
+  "format": "carousel",
+  "category": "RUNNING",
+  "pillar": "SPORT",
+  "caption": "The trade winds, or alisios, blow from the northeast for much of the year. They drop their moisture on the Caribbean slo"
+ },
+ {
+  "id": "18083876003772846",
+  "date": "2026-12-22",
+  "ts": "2026-12-22T15:20:54",
+  "base": "lib-cr-tilaran-run-1-story",
+  "format": "story",
+  "category": "RUNNING",
+  "pillar": "SPORT",
+  "caption": "The trade winds, or alisios, blow from the northeast for much of the year. They drop their moisture on the Caribbean slo"
  }
 ]
