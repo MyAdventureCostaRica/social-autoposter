@@ -10186,12 +10186,12 @@
  {
   "date": "2026-12-24",
   "metric": "followers",
-  "total": 578,
+  "total": 577,
   "countries": [
    {
     "code": "CR",
-    "pct": 51.4,
-    "value": 297
+    "pct": 51.3,
+    "value": 296
    },
    {
     "code": "US",
