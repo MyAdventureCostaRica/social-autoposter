@@ -9506,5 +9506,25 @@
   "category": "RUNNING",
   "pillar": "SPORT",
   "caption": "The trade winds, or alisios, blow from the northeast for much of the year. They drop their moisture on the Caribbean slo"
+ },
+ {
+  "id": "18121920460817938",
+  "date": "2026-12-24",
+  "ts": "2026-12-24T15:21:59",
+  "base": "lib-cr-ma-wildlife-1",
+  "format": "carousel",
+  "category": "COSTA RICA",
+  "pillar": "FIELD",
+  "caption": "Manuel Antonio shelters both 2-toed and 3-toed sloths along the central Pacific coast.\n\nFor 3-toed sloths, life relies o"
+ },
+ {
+  "id": "18085792838765166",
+  "date": "2026-12-24",
+  "ts": "2026-12-24T15:21:59",
+  "base": "lib-cr-ma-wildlife-1-story",
+  "format": "story",
+  "category": "COSTA RICA",
+  "pillar": "FIELD",
+  "caption": "Manuel Antonio shelters both 2-toed and 3-toed sloths along the central Pacific coast.\n\nFor 3-toed sloths, life relies o"
  }
 ]
