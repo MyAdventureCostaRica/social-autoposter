@@ -282,13 +282,13 @@ def count_reels():
     try:
         r = (cloudinary.search.Search()
              .expression("resource_type:video AND (folder:Reels OR folder:reels) AND -tags:posted")
-             .sort_by("created_at", "asc").max_results(100).execute())
+             .with_field("tags").sort_by("created_at", "asc").max_results(100).execute())
     except Exception as e:
         print("Reels count skipped (Cloudinary search):", e); return
     ready = short = 0
     for v in r.get("resources", []):
-        if v.get("public_id") in rejected:
-            continue
+        if v.get("public_id") in rejected or "repeat" in (v.get("tags") or []):
+            continue                         # rejected, or the same video as a posted reel
         dur = float(v.get("duration") or 0)
         if dur and dur < min_s:
             short += 1                       # too short to reach — reel.py evicts these

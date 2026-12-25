@@ -1320,19 +1320,33 @@ def prepare():
         f for f in glob.glob(os.path.join(SRC, "*"))
         if f.lower().endswith((".jpg", ".jpeg", ".png", ".heic", ".heif"))
     )
+    posted_hashes = []
+    if DEDUPE:
+        # EVERY posted photo. Until Dec 25 2026 this read only the last 200 file NAMES of the
+        # archive, so IMG_0008 to IMG_2243 were never compared and 3 posts repeated pictures
+        # from June and July. A repeat leaves the queue before anything is picked, so it can't
+        # come back inside a carousel either.
+        for p in sorted(glob.glob(os.path.join(POSTED, "*"))):
+            if p.lower().endswith((".jpg", ".jpeg", ".png", ".heic", ".heif")):
+                s = open_sig(p)
+                if s:
+                    posted_hashes.append(s[1])
+        fresh = []
+        for src in candidates:
+            cs = open_sig(src)
+            if cs and any(hamming(cs[1], ph) <= DEDUPE_HASH for ph in posted_hashes):
+                print("Already posted before, leaving the queue:", os.path.basename(src))
+                for f in (src, os.path.splitext(src)[0] + ".txt"):
+                    if os.path.exists(f):
+                        os.replace(f, os.path.join(REJECTED, os.path.basename(f)))
+                continue
+            fresh.append(src)
+        candidates = fresh
     if not candidates:
         json.dump({"skip": True, "why": "no photos"}, open(STATE, "w"))
         commit_push("No photos to post [skip ci]")
         summary("### Nothing to post\nNo photos in `source-photos/`. Add some.")
         return
-
-    posted_hashes = []
-    if DEDUPE:
-        for p in sorted(glob.glob(os.path.join(POSTED, "*")))[-200:]:
-            if p.lower().endswith((".jpg", ".jpeg", ".png", ".heic", ".heif")):
-                s = open_sig(p)
-                if s:
-                    posted_hashes.append(s[1])
 
     rejected_bases = set(rget("rejected_bases", []) or [])   # photos you rejected — never re-pick
     target = target_pillar()
@@ -1359,13 +1373,6 @@ def prepare():
                 if os.path.exists(_np):
                     os.remove(_np)
                 continue
-            # Skip a near-duplicate of something already posted — don't repeat near-twins.
-            if DEDUPE and posted_hashes:
-                cs = open_sig(src)
-                if cs and any(hamming(cs[1], ph) <= DEDUPE_HASH for ph in posted_hashes):
-                    print("Skipping near-duplicate of an already-posted photo:", os.path.basename(src))
-                    os.replace(src, os.path.join(REJECTED, os.path.basename(src)))
-                    continue
             note = ""
             note_path = os.path.splitext(src)[0] + ".txt"   # optional companion note: IMG_123.txt
             if os.path.exists(note_path):

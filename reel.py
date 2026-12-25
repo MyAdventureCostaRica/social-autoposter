@@ -17,7 +17,9 @@ Optional: give a clip a caption hint by setting a Cloudinary context field
 `note` on the asset (Media Library → asset → Context). Otherwise it captions from
 the frame alone.
 """
-import os, json, time, urllib.request, urllib.parse, urllib.error
+import datetime, io, os, json, time, urllib.request, urllib.parse, urllib.error
+from concurrent.futures import ThreadPoolExecutor
+from PIL import Image, ImageStat
 import autopost as ap
 import meta_token                       # caption_for, performance_brief, meta_post, CFG, TAGS
 
@@ -54,6 +56,122 @@ def config_cloudinary():
                          "CLOUDINARY_API_KEY and CLOUDINARY_API_SECRET as repo secrets.")
 
 
+# ---------- the same video under another file name ----------
+# "posted" is a tag on ONE Cloudinary file. One clip sat in the folder as 3 files with 3 names
+# and went out 3 times (Oct 9, Oct 10 and Dec 25 2026). So a clip's pictures are compared with
+# those of every clip already posted, and with the covers of the past year's reels.
+FRAMES = os.path.join(HERE, "metrics", "reel_frames.json")    # hashes, so each clip is sampled once
+SAME_BITS = 32         # of 256: two pictures this close are the same one
+COVER_BITS = 20        # a cover is a single picture, so it has to be closer
+COVER_DAYS = 365
+
+
+def picture_hashes(jpg):
+    """16x16 difference hashes of a frame: the whole picture and, when it is upright, its
+    centred 16:9 band, where a landscape clip sits once it is padded to 9:16. Nearly flat
+    pictures (black, plain fog) say nothing about a clip and are left out."""
+    im = Image.open(io.BytesIO(jpg)).convert("L")
+    w, h = im.size
+    views = [im]
+    if h > 1.2 * w:
+        band = round(w * 9 / 16)
+        views.append(im.crop((0, (h - band) // 2, w, (h + band) // 2)))
+    out = []
+    for v in views:
+        small = v.resize((17, 16), Image.LANCZOS)
+        if ImageStat.Stat(small).stddev[0] < 8:
+            continue
+        px = small.tobytes()
+        out.append("%064x" % sum(1 << (r * 16 + c) for r in range(16) for c in range(16)
+                                 if px[r * 17 + c] > px[r * 17 + c + 1]))
+    return out
+
+
+def near(a, b, bits):
+    return bin(int(a, 16) ^ int(b, 16)).count("1") <= bits
+
+
+def fetch_hashes(get_jpg, tries=3):
+    """Hashes of one picture, [] for a flat one, None when it could not be fetched."""
+    for i in range(tries):
+        try:
+            return picture_hashes(get_jpg())
+        except Exception as e:
+            err = e
+            time.sleep(2 * (i + 1))
+    print("picture not readable:", str(err)[:100])
+    return None
+
+
+def frames_of(clip, cache, step=1.0):
+    """Frames of a Cloudinary clip as hashes, one every `step` seconds over its first 15. None
+    when most of them could not be fetched, so that a bad connection is never read as "new
+    clip". A clip keeps the frames it was first sampled with."""
+    pid = clip["public_id"]
+    if pid not in cache:
+        n = max(1, int(min(15.0, float(clip.get("duration") or 8) - 0.1) / step) + 1)
+        with ThreadPoolExecutor(6) as ex:
+            got = list(ex.map(lambda i: fetch_hashes(lambda: thumb_bytes(pid, i * step, 320)), range(n)))
+        if sum(g is None for g in got) * 2 > n:
+            return None
+        cache[pid] = [g for g in got if g]
+    return cache[pid]
+
+
+def past_covers(cache):
+    """Covers of the past year's reels, the ones posted by hand included. Their addresses come
+    from posts.json, which the daily insights job refreshes. Best effort: one that has expired
+    is left out."""
+    try:
+        posts = json.load(open(os.path.join(HERE, "metrics", "posts.json")))
+    except Exception:
+        return []
+    since = (datetime.date.today() - datetime.timedelta(days=COVER_DAYS)).isoformat()
+    reels = [p for p in posts if p.get("format") in ("reel", "video") and p.get("thumb")
+             and p.get("date", "") >= since]
+    new = [p for p in reels if "ig:" + p["id"] not in cache]
+
+    def load(p):
+        with urllib.request.urlopen(p["thumb"], timeout=30) as r:
+            return r.read()
+    with ThreadPoolExecutor(6) as ex:
+        for p, h in zip(new, ex.map(lambda p: fetch_hashes(lambda: load(p), tries=1), new)):
+            if h is not None:
+                cache["ig:" + p["id"]] = [h]
+    return [(p["date"], cache["ig:" + p["id"]]) for p in reels if "ig:" + p["id"] in cache]
+
+
+def already_posted(clip, posted, covers, cache):
+    """What this clip repeats, in words, or None when it is new."""
+    # The new clip is sampled 5 times a second and the posted ones once: a cut of the same
+    # footage starts at another moment, and in a moving shot 1 second is another picture.
+    mine = frames_of(clip, cache, step=0.2)
+    length = float(clip.get("duration") or 8)
+    if mine is None:
+        raise RuntimeError(f"Cloudinary did not serve the frames of {clip['public_id']}: it can't "
+                           "be compared with the reels already posted, so it is not posted")
+    unseen = []
+    for p in posted:
+        theirs = frames_of(p, cache)
+        if theirs is None:
+            unseen.append(p["public_id"])
+        if not theirs:
+            continue
+        same = sum(any(near(a, b, SAME_BITS) for a in g for f in mine for b in f) for g in theirs)
+        shared = len(theirs) * min(1.0, length / float(p.get("duration") or length))
+        if same >= max(3, round(shared / 2)):        # half of what the two can have in common
+            return f"{p['public_id']} ({same} of its {len(theirs)} frames)"
+    if unseen:
+        print("Not compared, frames not served:", ", ".join(unseen))
+        if len(unseen) > max(2, len(posted) // 5):       # too blind to call the clip new
+            raise RuntimeError(f"Cloudinary did not serve the frames of {len(unseen)} of the "
+                               f"{len(posted)} posted clips: nothing is posted on a guess")
+    for date, cover in covers:
+        if any(near(a, b, COVER_BITS) for f in mine for a in f for g in cover for b in g):
+            return f"the reel of {date} (its cover is a frame of this clip)"
+    return None
+
+
 def next_clip():
     """Oldest video in the Cloudinary 'reels' folder not yet tagged 'posted', that is
     long enough and hasn't been rejected. Scoped to the folder ON PURPOSE so stock
@@ -63,6 +181,7 @@ def next_clip():
     import cloudinary, cloudinary.search
     min_s = float(ap.CFG.get("reel_min_seconds", 7))   # 7 s: the owner's researched minimum
     rejected = set(ap.rget("rejected_clips", []) or [])
+    folder = "resource_type:video AND (folder:Reels OR folder:reels)"
     # The SAME expression as fetch_insights.count_reels(), which runs every day. From Oct 16
     # to Dec 24 2026 this one also carried "AND -tags:too-short": Cloudinary answers that
     # clause with 400 "Query Error", the error was swallowed here, and every reel slot ended
@@ -70,13 +189,20 @@ def next_clip():
     # checked in Python below, and a failed search now fails the run (red + ❌ ping).
     try:
         r = (cloudinary.search.Search()
-             .expression("resource_type:video AND (folder:Reels OR folder:reels) AND -tags:posted")
+             .expression(folder + " AND -tags:posted")
              .with_field("tags").with_field("context")      # neither comes back unless asked for
              .sort_by("created_at", "asc").max_results(100).execute())
+        posted = (cloudinary.search.Search().expression(folder + " AND tags:posted")
+                  .sort_by("created_at", "desc").max_results(200).execute()).get("resources", [])
     except Exception as e:
         raise RuntimeError(f"Cloudinary search failed, no reel could be picked: {e}") from e
+    try:
+        cache = json.load(open(FRAMES))
+    except Exception:
+        cache = {}
+    covers, repeats, chosen = None, [], None
     for v in r.get("resources", []):
-        if "too-short" in (v.get("tags") or []):
+        if {"too-short", "repeat"} & set(v.get("tags") or []):
             continue
         dur = float(v.get("duration") or 0)
         if dur and dur < min_s:
@@ -100,8 +226,28 @@ def next_clip():
             continue
         if v.get("public_id") in rejected:
             print("Skipping a rejected clip:", v.get("public_id")); continue
-        return v
-    return None
+        if covers is None:
+            covers = past_covers(cache)
+            print(f"Repeat check: {len(posted)} posted clips, {len(covers)} covers of the past year")
+        twin = already_posted(v, posted, covers, cache)
+        if twin:
+            pid = v["public_id"]
+            print("Same video as one already posted, skipping:", pid, "=", twin)
+            repeats.append(pid)
+            try:
+                import cloudinary.uploader
+                cloudinary.uploader.add_tag("repeat", [pid], resource_type="video")
+            except Exception as e:
+                print("tag 'repeat' skipped (it is compared again next time):", e)
+            continue
+        chosen = v
+        break
+    json.dump(cache, open(FRAMES, "w"))
+    if repeats:
+        ap.wa_notify(f"♻️ {len(repeats)} clip(s) skipped, already posted under another file name: "
+                     + ", ".join(p.split("/")[-1] for p in repeats)
+                     + ". They stay in Cloudinary, tagged repeat.")
+    return chosen
 
 
 def clip_note(clip):
@@ -125,10 +271,11 @@ def caption_with_retry(*args, **kwargs):
         return ap.caption_for(*args, **kwargs)
 
 
-def thumb_bytes(public_id):
+def thumb_bytes(public_id, second=1, width=None):
     import cloudinary.utils
-    url = cloudinary.utils.cloudinary_url(public_id, resource_type="video",
-                                          format="jpg", start_offset="1", secure=True)[0]
+    size = {"width": width, "crop": "limit"} if width else {}
+    url = cloudinary.utils.cloudinary_url(public_id, resource_type="video", format="jpg",
+                                          start_offset=f"{second:g}", secure=True, **size)[0]
     with urllib.request.urlopen(url, timeout=60) as r:
         return r.read()
 
