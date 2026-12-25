@@ -166,6 +166,29 @@ def cr_today():
     return (_dt.datetime.utcnow() - _dt.timedelta(hours=6)).strftime("%Y-%m-%d")
 
 
+# The owner's schedule is run by Vercel (api/cron.js): photos from 09:15, reels Fri 12:15 and
+# Sat 09:00 Costa Rica. GitHub's own `schedule:` timers are only a backup, and they run hours
+# late: in Dec 2026 they landed after midnight, where cr_today() is a new day with no post yet,
+# so 5 photos went out between 00:10 and 06:07 and the 09:15 slot found the day "done".
+# The hours are the best-hours window of the Sep 2026 analysis of our own posts (08:00 to 15:00
+# strong, 16:00 on weak; still true on Dec 24 2026).
+BACKUP_HOURS = tuple(CFG.get("backup_hours", (8, 15)))    # Costa Rica hours, end not included
+
+def late_backup_run(days=()):
+    """True when GitHub's backup timer started this run outside the schedule's hours (and,
+    when `days` is given, outside those weekdays): the run must not pick anything to post.
+    Vercel's slots, approvals, uploads and manual runs are never held (owner, Sep 28 2026)."""
+    if os.environ.get("GITHUB_EVENT_NAME") != "schedule":
+        return False
+    import datetime as _dt
+    now = _dt.datetime.utcnow() - _dt.timedelta(hours=6)
+    if BACKUP_HOURS[0] <= now.hour < BACKUP_HOURS[1] and (not days or now.strftime("%a") in days):
+        return False
+    print(f"GitHub's backup timer ran late ({now.strftime('%a %H:%M')} Costa Rica), outside the "
+          "posting schedule; skipping.")
+    return True
+
+
 MODELS_URL = os.environ.get("CAPTION_API_URL", "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions")
 MODEL = CFG.get("caption_model", "gemini-3.7-flash")
 # Google retires/renames models often (2.5-flash died with a 404 within weeks of the
@@ -1273,6 +1296,11 @@ def prepare():
         # no commit here: backup slots run several times a day and this is the normal no-op
         summary("### Already posted today\nA post already went out today — skipping.")
         print("Already posted today; skipping."); return
+    if late_backup_run():
+        json.dump({"skip": True, "why": "late backup timer"}, open(STATE, "w"))
+        summary("### Late backup timer\nGitHub started this run outside the posting hours. "
+                "The next slot posts.")
+        return
     # Cadence (Esteban, Nov 19 2026): 4 photo posts a week, on config "post_days" (Costa Rica
     # time). Reels keep their own Fri/Sat slots; dashboard uploads and "New caption" are
     # handled above and run any day. A forced run ignores the days.

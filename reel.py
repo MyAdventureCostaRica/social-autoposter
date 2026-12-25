@@ -346,6 +346,8 @@ def stage_reel():
                 "duration": info.get("duration") or 0}
         print("Ingesting uploaded reel:", ing["public_id"])
     else:
+        if not force and ap.late_backup_run(days=("Fri", "Sat")):     # reels go out Fri and Sat
+            return
         clip = next_clip()
     if not clip:
         print("No eligible clips (none long enough, or all posted/rejected)."); return
