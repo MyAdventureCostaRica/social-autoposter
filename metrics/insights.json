@@ -13383,5 +13383,22 @@
   "navigation": 5,
   "interactions": 0,
   "eng_rate": 0.0
+ },
+ {
+  "id": "18138464704841152",
+  "date": "2026-12-25",
+  "base": "9A436C3C-6617-46C0-8037-5CF984B53535_kz9ulv",
+  "format": "reel",
+  "category": "COSTA RICA",
+  "pillar": "FIELD",
+  "reach": 81,
+  "likes": 11,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 11,
+  "views": 183,
+  "interactions": 11,
+  "eng_rate": 0.1358
  }
 ]
