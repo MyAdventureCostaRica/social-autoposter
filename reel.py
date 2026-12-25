@@ -63,15 +63,21 @@ def next_clip():
     import cloudinary, cloudinary.search
     min_s = float(ap.CFG.get("reel_min_seconds", 7))   # 7 s: the owner's researched minimum
     rejected = set(ap.rget("rejected_clips", []) or [])
+    # The SAME expression as fetch_insights.count_reels(), which runs every day. From Oct 16
+    # to Dec 24 2026 this one also carried "AND -tags:too-short": Cloudinary answers that
+    # clause with 400 "Query Error", the error was swallowed here, and every reel slot ended
+    # green with "No eligible clips" while 16 clips were waiting. So the too-short tag is
+    # checked in Python below, and a failed search now fails the run (red + ❌ ping).
     try:
         r = (cloudinary.search.Search()
-             .expression("resource_type:video AND (folder:Reels OR folder:reels) "
-                         "AND -tags:posted AND -tags:too-short")
-             .sort_by("created_at", "asc").max_results(50).execute())
+             .expression("resource_type:video AND (folder:Reels OR folder:reels) AND -tags:posted")
+             .with_field("tags").with_field("context")      # neither comes back unless asked for
+             .sort_by("created_at", "asc").max_results(100).execute())
     except Exception as e:
-        print("Cloudinary search error (no reel posted):", e)
-        return None
+        raise RuntimeError(f"Cloudinary search failed, no reel could be picked: {e}") from e
     for v in r.get("resources", []):
+        if "too-short" in (v.get("tags") or []):
+            continue
         dur = float(v.get("duration") or 0)
         if dur and dur < min_s:
             # Owner's rule (Oct 16 2026): "If the video is under 7 seconds you erase them,
@@ -96,6 +102,13 @@ def next_clip():
             print("Skipping a rejected clip:", v.get("public_id")); continue
         return v
     return None
+
+
+def clip_note(clip):
+    """The clip's checked facts: the `note` field of its Cloudinary context. The Admin API
+    nests it under "custom", the Search API may return it flat, so both shapes are read."""
+    c = clip.get("context") or {}
+    return str((c.get("custom") or {}).get("note") or c.get("note") or "").strip()
 
 
 def caption_with_retry(*args, **kwargs):
@@ -238,7 +251,7 @@ def main():
         return
     pid = clip["public_id"]
     video_url = clip["secure_url"]
-    note = ((clip.get("context") or {}).get("custom") or {}).get("note", "")
+    note = clip_note(clip)
     print("Clip:", pid)
 
     learn = ap.performance_brief()
@@ -338,7 +351,7 @@ def stage_reel():
         print("No eligible clips (none long enough, or all posted/rejected)."); return
     pid = clip["public_id"]
     dur = float(clip.get("duration") or 0)
-    note = ((clip.get("context") or {}).get("custom") or {}).get("note", "")
+    note = clip_note(clip)
     print("Clip:", pid, f"({dur:.1f}s)")
     learn = ap.performance_brief()
     want = ap.target_pillar()                 # the plan decides which kind of post this reel is
