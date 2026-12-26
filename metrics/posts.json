@@ -9547,5 +9547,25 @@
   "category": "COSTA RICA",
   "pillar": "FIELD",
   "caption": "In tropical forests, soil holds almost none of the nutrients.\n\nHeavy rainfall washes minerals out of the ground, so tree"
+ },
+ {
+  "id": "18125729441063420",
+  "date": "2026-12-26",
+  "ts": "2026-12-26T15:21:35",
+  "base": "lib-cr-tilaran-wind-2",
+  "format": "single",
+  "category": "CYCLING",
+  "pillar": "SPORT",
+  "caption": "The trade winds blow across the ridges of Tilar\u00e1n from November to April.\n\nThey move in from the Caribbean, making the w"
+ },
+ {
+  "id": "17923203372495135",
+  "date": "2026-12-26",
+  "ts": "2026-12-26T15:21:35",
+  "base": "lib-cr-tilaran-wind-2-story",
+  "format": "story",
+  "category": "CYCLING",
+  "pillar": "SPORT",
+  "caption": "The trade winds blow across the ridges of Tilar\u00e1n from November to April.\n\nThey move in from the Caribbean, making the w"
  }
 ]
