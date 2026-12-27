@@ -9570,5 +9570,25 @@
   "category": "CYCLING",
   "pillar": "SPORT",
   "caption": "The trade winds blow across the ridges of Tilar\u00e1n from November to April.\n\nThey move in from the Caribbean, making the w"
+ },
+ {
+  "id": "17963920164277253",
+  "date": "2026-12-27",
+  "ts": "2026-12-27T15:20:01",
+  "base": "lib-cr-punta-uva-1",
+  "format": "carousel",
+  "category": "COSTA RICA",
+  "pillar": "COUNTRY",
+  "caption": "The cooking along Talamanca\u2019s south Caribbean coast came with the Afro-Caribbean families who settled it.\n\nRice and bean"
+ },
+ {
+  "id": "18003982500021306",
+  "date": "2026-12-27",
+  "ts": "2026-12-27T15:20:01",
+  "base": "lib-cr-punta-uva-1-story",
+  "format": "story",
+  "category": "COSTA RICA",
+  "pillar": "COUNTRY",
+  "caption": "The cooking along Talamanca\u2019s south Caribbean coast came with the Afro-Caribbean families who settled it.\n\nRice and bean"
  }
 ]
