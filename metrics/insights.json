@@ -13243,7 +13243,7 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "FIELD",
-  "reach": 24,
+  "reach": 25,
   "likes": 3,
   "comments": 0,
   "saved": 0,
@@ -13253,7 +13253,7 @@
   "profile_visits": 1,
   "follows": 0,
   "interactions": 3,
-  "eng_rate": 0.125
+  "eng_rate": 0.12
  },
  {
   "id": "18395120179227780",
@@ -13391,15 +13391,9 @@
   "format": "reel",
   "category": "COSTA RICA",
   "pillar": "FIELD",
-  "reach": 354,
-  "likes": 21,
-  "comments": 0,
-  "saved": 0,
-  "shares": 0,
-  "total_interactions": 21,
-  "views": 602,
-  "interactions": 21,
-  "eng_rate": 0.0593
+  "error": "Unsupported get request. Object with ID '18138464704841152' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+  "interactions": 0,
+  "eng_rate": null
  },
  {
   "id": "17871431691675491",
@@ -13468,7 +13462,7 @@
   "saved": 0,
   "shares": 0,
   "total_interactions": 6,
-  "views": 102,
+  "views": 103,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 6,
@@ -13499,17 +13493,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "COUNTRY",
-  "reach": 12,
-  "likes": 1,
+  "reach": 33,
+  "likes": 2,
   "comments": 0,
   "saved": 0,
   "shares": 0,
-  "total_interactions": 1,
-  "views": 25,
+  "total_interactions": 2,
+  "views": 68,
   "profile_visits": 0,
   "follows": 0,
-  "interactions": 1,
-  "eng_rate": 0.0833
+  "interactions": 2,
+  "eng_rate": 0.0606
  },
  {
   "id": "17924985525538551",
