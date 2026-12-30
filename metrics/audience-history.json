@@ -10588,12 +10588,12 @@
  {
   "date": "2026-12-30",
   "metric": "followers",
-  "total": 577,
+  "total": 579,
   "countries": [
    {
     "code": "CR",
-    "pct": 51.1,
-    "value": 295
+    "pct": 51.3,
+    "value": 297
    },
    {
     "code": "US",
@@ -10622,8 +10622,8 @@
    },
    {
     "code": "IT",
-    "pct": 1.9,
-    "value": 11
+    "pct": 2.1,
+    "value": 12
    },
    {
     "code": "MX",
