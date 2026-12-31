@@ -13134,15 +13134,15 @@
   "pillar": "PEOPLE",
   "reach": 17,
   "likes": 4,
-  "comments": 1,
+  "comments": 2,
   "saved": 0,
   "shares": 0,
-  "total_interactions": 5,
+  "total_interactions": 6,
   "views": 38,
   "profile_visits": 1,
   "follows": 0,
-  "interactions": 5,
-  "eng_rate": 0.2941
+  "interactions": 6,
+  "eng_rate": 0.3529
  },
  {
   "id": "18205841422378914",
@@ -13169,17 +13169,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "COUNTRY",
-  "reach": 30,
+  "reach": 31,
   "likes": 4,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 4,
-  "views": 75,
+  "views": 77,
   "profile_visits": 1,
   "follows": 0,
   "interactions": 4,
-  "eng_rate": 0.1333
+  "eng_rate": 0.129
  },
  {
   "id": "18403448764164770",
@@ -13402,15 +13402,15 @@
   "format": "reel",
   "category": "COSTA RICA",
   "pillar": "FIELD",
-  "reach": 107,
+  "reach": 108,
   "likes": 5,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 5,
-  "views": 144,
+  "views": 145,
   "interactions": 5,
-  "eng_rate": 0.0467
+  "eng_rate": 0.0463
  },
  {
   "id": "18125729441063420",
@@ -13493,17 +13493,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "COUNTRY",
-  "reach": 58,
-  "likes": 4,
+  "reach": 66,
+  "likes": 5,
   "comments": 2,
   "saved": 0,
   "shares": 0,
-  "total_interactions": 6,
-  "views": 120,
+  "total_interactions": 7,
+  "views": 132,
   "profile_visits": 0,
   "follows": 1,
-  "interactions": 6,
-  "eng_rate": 0.1034
+  "interactions": 7,
+  "eng_rate": 0.1061
  },
  {
   "id": "17924985525538551",
@@ -13522,5 +13522,35 @@
   "navigation": 9,
   "interactions": 0,
   "eng_rate": 0.0
+ },
+ {
+  "id": "18462185485122543",
+  "date": "2026-12-31",
+  "base": "lib-wl-tortuguero-dawn-1",
+  "format": "carousel",
+  "category": "COSTA RICA",
+  "pillar": "PEOPLE",
+  "reach": 4,
+  "likes": 0,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 0,
+  "views": 7,
+  "profile_visits": 0,
+  "follows": 0,
+  "interactions": 0,
+  "eng_rate": 0.0
+ },
+ {
+  "id": "18624201211065636",
+  "date": "2026-12-31",
+  "base": "lib-wl-tortuguero-dawn-1-story",
+  "format": "story",
+  "category": "COSTA RICA",
+  "pillar": "PEOPLE",
+  "error": "(#10) Not enough viewers for the media to show insights",
+  "interactions": 0,
+  "eng_rate": null
  }
 ]
