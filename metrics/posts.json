@@ -9612,5 +9612,25 @@
   "category": "COSTA RICA",
   "pillar": "COUNTRY",
   "caption": "The tall cypress standing along the roads near Monteverde is not native to Costa Rica.\n\n*Cupressus lusitanica* was broug"
+ },
+ {
+  "id": "18462185485122543",
+  "date": "2026-12-31",
+  "ts": "2026-12-31T15:19:00",
+  "base": "lib-wl-tortuguero-dawn-1",
+  "format": "carousel",
+  "category": "COSTA RICA",
+  "pillar": "PEOPLE",
+  "caption": "In 1955, a zoologist named Archie Carr began tagging green turtles on the beach at Tortuguero.\n\nCarr, from the Universit"
+ },
+ {
+  "id": "18624201211065636",
+  "date": "2026-12-31",
+  "ts": "2026-12-31T15:19:00",
+  "base": "lib-wl-tortuguero-dawn-1-story",
+  "format": "story",
+  "category": "COSTA RICA",
+  "pillar": "PEOPLE",
+  "caption": "In 1955, a zoologist named Archie Carr began tagging green turtles on the beach at Tortuguero.\n\nCarr, from the Universit"
  }
 ]
