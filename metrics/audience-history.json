@@ -10684,8 +10684,8 @@
    },
    {
     "code": "ES",
-    "pct": 2.4,
-    "value": 14
+    "pct": 2.2,
+    "value": 13
    },
    {
     "code": "IT",
@@ -10703,11 +10703,6 @@
     "value": 10
    },
    {
-    "code": "FR",
-    "pct": 1.2,
-    "value": 7
-   },
-   {
     "code": "CH",
     "pct": 1.2,
     "value": 7
@@ -10716,6 +10711,11 @@
     "code": "CO",
     "pct": 1.2,
     "value": 7
+   },
+   {
+    "code": "FR",
+    "pct": 1.0,
+    "value": 6
    }
   ]
  }
