@@ -1,31 +1,31 @@
 {
  "stats": {
-  "generated": "2026-12-01",
+  "generated": "2027-01-01",
   "current_learner_thresholds": {
    "REACH_FLOOR": 50,
    "HALFLIFE_DAYS": 90,
    "SAVES_DEAD": 0.05
   },
   "min_age_days": 2,
-  "total_posts": 988,
-  "with_insights": 291,
-  "eligible": 67,
-  "eligible_recent_12mo": 49,
+  "total_posts": 1024,
+  "with_insights": 327,
+  "eligible": 70,
+  "eligible_recent_12mo": 52,
   "date_range": [
    "2017-07-23",
-   "2026-12-01"
+   "2026-12-31"
   ],
   "interaction_mix_pct": {
    "saved": 0.7,
-   "shares": 5.1,
-   "likes": 85.8,
-   "comments": 3.5
+   "shares": 5.0,
+   "likes": 85.9,
+   "comments": 3.7
   },
   "format_leaderboard": [
    {
     "format": "carousel",
-    "avg_eng_rate": 0.1302,
-    "n": 6
+    "avg_eng_rate": 0.1178,
+    "n": 8
    },
    {
     "format": "single",
@@ -34,8 +34,8 @@
    },
    {
     "format": "reel",
-    "avg_eng_rate": 0.0506,
-    "n": 40
+    "avg_eng_rate": 0.0501,
+    "n": 41
    },
    {
     "format": "story",
@@ -50,19 +50,29 @@
     "n": 4
    },
    {
+    "pillar": "COUNTRY",
+    "avg_eng_rate": 0.1058,
+    "n": 2
+   },
+   {
     "pillar": "EXPERIENCE",
     "avg_eng_rate": 0.0617,
     "n": 5
    },
    {
     "pillar": "ROUTE",
-    "avg_eng_rate": 0.0566,
+    "avg_eng_rate": 0.0564,
     "n": 27
    },
    {
     "pillar": "KNOWLEDGE",
     "avg_eng_rate": 0.0479,
     "n": 6
+   },
+   {
+    "pillar": "FIELD",
+    "avg_eng_rate": 0.0463,
+    "n": 1
    },
    {
     "pillar": "EXPEDITION",
@@ -83,7 +93,7 @@
    },
    {
     "category": "CYCLING",
-    "avg_eng_rate": 0.0838,
+    "avg_eng_rate": 0.0835,
     "n": 13
    },
    {
@@ -103,8 +113,8 @@
    },
    {
     "category": "COSTA RICA",
-    "avg_eng_rate": 0.0281,
-    "n": 12
+    "avg_eng_rate": 0.0502,
+    "n": 15
    }
   ],
   "unlabeled_history_n": 23,
@@ -152,16 +162,16 @@
     "shares": 6
    },
    {
-    "hour_cr": 9,
-    "n": 10,
-    "avg_reach": 214,
-    "shares": 1
-   },
-   {
     "hour_cr": 19,
     "n": 4,
     "avg_reach": 202,
     "shares": 2
+   },
+   {
+    "hour_cr": 9,
+    "n": 13,
+    "avg_reach": 182,
+    "shares": 1
    },
    {
     "hour_cr": 21,
@@ -209,20 +219,20 @@
   "publish_weekday_leaderboard": [
    {
     "weekday": "Sat",
-    "n": 13,
-    "avg_reach": 544,
+    "n": 14,
+    "avg_reach": 513,
     "shares": 11
    },
    {
     "weekday": "Fri",
     "n": 16,
-    "avg_reach": 270,
+    "avg_reach": 271,
     "shares": 11
    },
    {
     "weekday": "Tue",
-    "n": 9,
-    "avg_reach": 202,
+    "n": 10,
+    "avg_reach": 188,
     "shares": 8
    },
    {
@@ -239,8 +249,8 @@
    },
    {
     "weekday": "Sun",
-    "n": 7,
-    "avg_reach": 153,
+    "n": 8,
+    "avg_reach": 141,
     "shares": 2
    },
    {
@@ -252,6 +262,28 @@
   ],
   "posting_time_policy": "Live policy since Sep 2026: manual approvals outside 08:00-15:00 CR are held and published at 08:05 CR; reels run Fri 12:15 + Sat 09:00 CR. Judge these hour/weekday boards against that policy; n per bucket is small, so propose timing changes only on clear, repeated patterns.",
   "top_posts": [
+   {
+    "date": "2026-12-27",
+    "format": "carousel",
+    "pillar": "COUNTRY",
+    "reach": 56,
+    "interactions": 6,
+    "shares": 0,
+    "saved": 0,
+    "eng_rate": 0.1071,
+    "caption": "The cooking along Talamanca’s south Caribbean coast came with the Afro-Caribbean families who settled it.\n\nRice and bean"
+   },
+   {
+    "date": "2026-12-29",
+    "format": "carousel",
+    "pillar": "COUNTRY",
+    "reach": 67,
+    "interactions": 7,
+    "shares": 0,
+    "saved": 0,
+    "eng_rate": 0.1045,
+    "caption": "The tall cypress standing along the roads near Monteverde is not native to Costa Rica.\n\n*Cupressus lusitanica* was broug"
+   },
    {
     "date": "2026-10-03",
     "format": "single",
@@ -317,32 +349,10 @@
     "saved": 0,
     "eng_rate": 0.125,
     "caption": "Sub-five hours, fourth overall — my fastest 50K. What the last ten kilometres taught me: the mountain sets the pace, and"
-   },
-   {
-    "date": "2026-08-15",
-    "format": "carousel",
-    "pillar": "ROUTE",
-    "reach": 55,
-    "interactions": 8,
-    "shares": 0,
-    "saved": 0,
-    "eng_rate": 0.1455,
-    "caption": "Cycling in Costa Rica is at its best when the road climbs out of the valley and lets the wind take over. I look for rout"
-   },
-   {
-    "date": "2026-10-30",
-    "format": "reel",
-    "pillar": "ROUTE",
-    "reach": 52,
-    "interactions": 4,
-    "shares": 0,
-    "saved": 0,
-    "eng_rate": 0.0769,
-    "caption": "The roads crossing Costa Rica’s mountain ridges lose elevation quickly. You start above 2,000 metres on cool asphalt, wo"
    }
   ],
-  "photo_queue": 81,
-  "errored_posts_90d": 12
+  "photo_queue": 26,
+  "errored_posts_90d": 7
  },
- "markdown": "### 1. Readout: The State of My Adventure Costa Rica\nThe data reveals a clear shift: **Reach** is our current primary currency, with a distinct preference for **Carousel** formats (13.02% engagement) over Reels (5.06%). While our Founder-led content and Cycling/Multi-sport categories drive the highest engagement, our reach is currently peaking on Saturdays and during the 14:00 hour. We are effectively building a community of \"knowledge seekers,\" as evidenced by the high performance of posts detailing the physical realities of training (e.g., \"The salt on your skin is the real measure\"). We are currently in a \"quality over quantity\" phase where reach is modest, but engagement rates remain robust.\n\n### 2. Proposed Changes\n*   **REACH_FLOOR:** Maintain at **50**. With a small signal pool (67 eligible posts), increasing this would starve the learner of data; keeping it here ensures we continue to learn from our best-performing content.\n*   **HALFLIFE_DAYS:** Reduce from **90 to 60**. Our recent performance data (Q3/Q4 2026) is significantly more indicative of current audience behavior than 2017–2025 data. A shorter half-life will force the learner to prioritize recent trends.\n*   **SAVES_DEAD:** Maintain at **0.05**. Our current interaction mix shows `saved` at only 0.7%. This metric is currently too thin to serve as a reliable signal for content success; we should focus on `shares` (5.1%) and `eng_rate` instead.\n*   **Captioner Brief (BRAND_PROMPT):** Update to explicitly favor the \"Founder’s Perspective\" and \"Technical Knowledge\" pillars. The data shows that when we share specific, grounded observations—like the \"steel bridges\" or \"midday training blocks\"—engagement spikes. The brief should encourage the writer to lead with a \"sensory hook\" followed by a \"technical insight.\"\n\n### 3. Experiments for the Next 30 Days\n\n1.  **The \"Saturday Carousel\" Pivot:**\n    *   **Action:** Shift all Saturday posts to the Carousel format, focusing exclusively on the \"FOUNDER\" or \"ROUTE\" pillars.\n    *   **Metric:** Compare the `avg_reach` and `eng_rate` of these Saturday carousels against the current baseline of 544 reach/13% engagement.\n2.  **The 14:00 Window Test:**\n    *   **Action:** Move two high-value \"KNOWLEDGE\" pillar posts to the 14:00 CR time slot, as this slot currently shows our highest average reach (1,510).\n    *   **Metric:** Observe if the reach multiplier holds or if it was an outlier of the small sample size (n=2).\n3.  **The \"Technical Hook\" Experiment:**\n    *   **Action:** For all posts, replace general captions with a specific, sensory-technical hook (e.g., \"The salt on your skin,\" \"The mountain sets the pace\").\n    *   **Metric:** Monitor `shares` and `eng_rate`. We are looking to move the `shares` needle above the current 5.1% average by providing content that feels like \"insider knowledge.\"\n\n***\n\n*Note: These recommendations are based on the provided dataset. I await your approval before updating the `autopost.py` logic or the `BRAND_PROMPT`.*"
+ "markdown": "# System Review: My Adventure Costa Rica Auto-Poster\n\n## 1. Readout\n\nAcross our eligible performance pool of 70 posts (52 within the last 12 months out of 327 posts with insights data), the primary live currencies driving our distribution are **likes** (85.9% of total interactions) and **shares** (5.0%), while saved interactions account for just 0.7%. In terms of content formats, multi-image visual storytelling leads efficiency: carousels average an engagement rate of 0.1178 ($n=8$) and single photos average 0.1086 ($n=13$), outperforming reels at 0.0501 ($n=41$). By content pillar, personal founder narratives earn the highest engagement rate at 0.1262 ($n=4$), followed by `EXPERIENCE` at 0.0617 ($n=5$) and `ROUTE` at 0.0564 ($n=27$). Distribution timing shows strong weekend reach performance: Saturdays lead with an average reach of 513 ($n=14$, 11 total shares) and Fridays follow at 271 average reach ($n=16$, 11 total shares), compared to lower mid-week reach baselines.\n\n---\n\n## 2. Proposed Changes\n\nThe following adjustments are proposed for owner review and approval prior to implementation:\n\n1. **Learner Threshold Edit — Reduce `SAVES_DEAD` from `0.05` to `0.01` (Delta: `-0.04`)**\n   * *Data rationale*: Saved posts represent only 0.7% (0.007) of our total interaction mix, whereas likes make up 85.9% and shares 5.0%. The current `SAVES_DEAD` baseline of 0.05 (5.0%) inappropriately marks high-performing posts as inactive simply because our audience engages via sharing and liking rather than saving. Adjusting `SAVES_DEAD` to 0.01 aligns the learner with actual audience behavior.\n2. **Learner Threshold Edit — Maintain `REACH_FLOOR` at `50` and `HALFLIFE_DAYS` at `90` (Delta: `0`)**\n   * *Data rationale*: With 52 of 70 eligible posts occurring in the last 12 months and top-performing posts recording reach values between 52 and 98 (e.g., 2026-10-03 single photo reach 98; 2026-09-13 carousel reach 52), the current floor of 50 effectively filters out low-signal noise without suppressing valid recent posts.\n3. **Captioner Brief Edit — Prioritize Authentic Founder Scouting Narratives**\n   * *Data rationale*: Content under the `FOUNDER` pillar generates our highest engagement rate (0.1262, $n=4$). Top-performing captions center on authentic personal reflections, such as *\"Saturday I pinned on a race number for the first time since my heart attack...\"* (0.1481 eng rate) and *\"Sub-five hours, fourth overall — my fastest 50K...\"* (0.1250 eng rate). We propose updating the `BRAND_PROMPT` to encourage first-person scouting insights and expedition reflections while strictly preserving our luxury-editorial voice, maintaining formal *usted* in Spanish references, and keeping the 80/20 value-to-invite ratio.\n\n---\n\n## 3. Experiments for the Next 30 Days\n\nThe following 3 experiments test specific optimizations grounded in statistically viable buckets ($n \\ge 3$):\n\n1. **Experiment 1: Shift 2 Weekly Posts from Reels to Multi-Slide Carousels**\n   * *Hypothesis*: Increasing carousel output will raise overall feed engagement rate, as carousels currently average 0.1178 ($n=8$) compared to reels at 0.0501 ($n=41$). Top carousels like *\"Mountain biking in Costa Rica means accepting that the trail eventually meets the water...\"* (0.1346 eng rate) demonstrate that visual gallery narratives resonate strongly.\n   * *Metric*: Average engagement rate across carousel posts over 30 days (Target: $>0.1000$).\n2. **Experiment 2: Anchor Primary Route and Knowledge Content on Friday & Saturday**\n   * *Hypothesis*: Scheduling core route and knowledge posts during high-reach weekend windows will maximize organic discovery and shares.\n   * *Data grounding*: Saturday posts average a reach of 513 ($n=14$, 11 total shares) and Friday posts average 271 reach ($n=16$, 11 total shares), whereas Monday posts average 94 reach ($n=4$, 0 shares).\n   * *Metric*: Average reach per post and total shares on weekend releases over 30 days (Target: $>300$ average reach per post).\n3. **Experiment 3: Integrate Founder Voice into Cycling and Running Category Captions**\n   * *Hypothesis*: Infusing `FOUNDER`-style personal scouting context into `CYCLING` (0.0835 avg eng rate, $n=13$) and `RUNNING` (0.0579 avg eng rate, $n=13$) posts will elevate interaction rates across sport content.\n   * *Data grounding*: Captions framed around personal scouting experience (*\"I have spent years scouting the ridges of Costa Rica, and I have learned one thing: the mountain sets the pace...\"*) achieved an engagement rate of 0.1579.\n   * *Metric*: Average engagement rate on `CYCLING` and `RUNNING` posts carrying a founder perspective (Target: $>0.1100$)."
 }
