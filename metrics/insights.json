@@ -13493,17 +13493,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "COUNTRY",
-  "reach": 71,
+  "reach": 72,
   "likes": 5,
   "comments": 2,
   "saved": 0,
   "shares": 0,
   "total_interactions": 7,
-  "views": 142,
+  "views": 146,
   "profile_visits": 0,
   "follows": 1,
   "interactions": 7,
-  "eng_rate": 0.0986
+  "eng_rate": 0.0972
  },
  {
   "id": "17924985525538551",
@@ -13530,17 +13530,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "PEOPLE",
-  "reach": 17,
+  "reach": 18,
   "likes": 3,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 3,
-  "views": 39,
+  "views": 44,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 3,
-  "eng_rate": 0.1765
+  "eng_rate": 0.1667
  },
  {
   "id": "18624201211065636",
@@ -13559,5 +13559,39 @@
   "navigation": 19,
   "interactions": 0,
   "eng_rate": 0.0
+ },
+ {
+  "id": "18199259140402116",
+  "date": "2027-01-01",
+  "base": "reel-10-tent-bats_e7ypyw",
+  "format": "reel",
+  "category": "COSTA RICA",
+  "pillar": "FIELD",
+  "reach": 1278,
+  "likes": 86,
+  "comments": 0,
+  "saved": 4,
+  "shares": 3,
+  "total_interactions": 94,
+  "views": 1553,
+  "interactions": 94,
+  "eng_rate": 0.0736
+ },
+ {
+  "id": "18121005482032865",
+  "date": "2027-01-01",
+  "base": "ijrkevg3wyvmxrjz6v9q",
+  "format": "reel",
+  "category": "COSTA RICA",
+  "pillar": "FIELD",
+  "reach": 67,
+  "likes": 8,
+  "comments": 0,
+  "saved": 0,
+  "shares": 0,
+  "total_interactions": 8,
+  "views": 100,
+  "interactions": 8,
+  "eng_rate": 0.1194
  }
 ]
