@@ -13280,7 +13280,7 @@
   "format": "single",
   "category": "COSTA RICA",
   "pillar": "FIELD",
-  "reach": 27,
+  "reach": 28,
   "likes": 3,
   "comments": 0,
   "saved": 0,
@@ -13290,7 +13290,7 @@
   "profile_visits": 0,
   "follows": 0,
   "interactions": 3,
-  "eng_rate": 0.1111
+  "eng_rate": 0.1071
  },
  {
   "id": "18152305399604439",
@@ -13456,17 +13456,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "COUNTRY",
-  "reach": 56,
+  "reach": 58,
   "likes": 6,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 6,
-  "views": 111,
+  "views": 115,
   "profile_visits": 0,
   "follows": 0,
   "interactions": 6,
-  "eng_rate": 0.1071
+  "eng_rate": 0.1034
  },
  {
   "id": "18003982500021306",
@@ -13493,17 +13493,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "COUNTRY",
-  "reach": 67,
+  "reach": 71,
   "likes": 5,
   "comments": 2,
   "saved": 0,
   "shares": 0,
   "total_interactions": 7,
-  "views": 133,
+  "views": 142,
   "profile_visits": 0,
   "follows": 1,
   "interactions": 7,
-  "eng_rate": 0.1045
+  "eng_rate": 0.0986
  },
  {
   "id": "17924985525538551",
@@ -13530,17 +13530,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "PEOPLE",
-  "reach": 12,
-  "likes": 0,
+  "reach": 17,
+  "likes": 3,
   "comments": 0,
   "saved": 0,
   "shares": 0,
-  "total_interactions": 0,
-  "views": 28,
+  "total_interactions": 3,
+  "views": 39,
   "profile_visits": 0,
   "follows": 0,
-  "interactions": 0,
-  "eng_rate": 0.0
+  "interactions": 3,
+  "eng_rate": 0.1765
  },
  {
   "id": "18624201211065636",
