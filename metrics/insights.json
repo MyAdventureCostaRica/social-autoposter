@@ -13493,17 +13493,17 @@
   "format": "carousel",
   "category": "COSTA RICA",
   "pillar": "COUNTRY",
-  "reach": 72,
+  "reach": 73,
   "likes": 5,
   "comments": 2,
   "saved": 0,
   "shares": 0,
   "total_interactions": 7,
-  "views": 146,
+  "views": 147,
   "profile_visits": 0,
   "follows": 1,
   "interactions": 7,
-  "eng_rate": 0.0972
+  "eng_rate": 0.0959
  },
  {
   "id": "17924985525538551",
@@ -13567,15 +13567,15 @@
   "format": "reel",
   "category": "COSTA RICA",
   "pillar": "FIELD",
-  "reach": 1278,
+  "reach": 1318,
   "likes": 86,
   "comments": 0,
   "saved": 4,
-  "shares": 3,
-  "total_interactions": 94,
-  "views": 1553,
-  "interactions": 94,
-  "eng_rate": 0.0736
+  "shares": 2,
+  "total_interactions": 93,
+  "views": 1567,
+  "interactions": 93,
+  "eng_rate": 0.0706
  },
  {
   "id": "18121005482032865",
@@ -13584,14 +13584,14 @@
   "format": "reel",
   "category": "COSTA RICA",
   "pillar": "FIELD",
-  "reach": 67,
+  "reach": 71,
   "likes": 8,
   "comments": 0,
   "saved": 0,
   "shares": 0,
   "total_interactions": 8,
-  "views": 100,
+  "views": 101,
   "interactions": 8,
-  "eng_rate": 0.1194
+  "eng_rate": 0.1127
  }
 ]
